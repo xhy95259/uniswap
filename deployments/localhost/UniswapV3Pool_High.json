@@ -1,0 +1,1117 @@
+{
+  "address": "0xA51c1fc2f0D1a1b8494Ed1FE312d7C3a78Ed91C0",
+  "abi": [
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "_factory",
+          "type": "address"
+        },
+        {
+          "internalType": "address",
+          "name": "_token0",
+          "type": "address"
+        },
+        {
+          "internalType": "address",
+          "name": "_token1",
+          "type": "address"
+        },
+        {
+          "internalType": "uint24",
+          "name": "_fee",
+          "type": "uint24"
+        },
+        {
+          "internalType": "int24",
+          "name": "_tickSpacing",
+          "type": "int24"
+        }
+      ],
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "inputs": [],
+      "name": "ReentrancyGuardReentrantCall",
+      "type": "error"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "owner",
+          "type": "address"
+        },
+        {
+          "indexed": true,
+          "internalType": "int24",
+          "name": "tickLower",
+          "type": "int24"
+        },
+        {
+          "indexed": true,
+          "internalType": "int24",
+          "name": "tickUpper",
+          "type": "int24"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint128",
+          "name": "amount",
+          "type": "uint128"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "amount0",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "amount1",
+          "type": "uint256"
+        }
+      ],
+      "name": "Burn",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "recipient",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "amount0",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "amount1",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "paid0",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "paid1",
+          "type": "uint256"
+        }
+      ],
+      "name": "Flash",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": false,
+          "internalType": "uint160",
+          "name": "sqrtPriceX96",
+          "type": "uint160"
+        },
+        {
+          "indexed": false,
+          "internalType": "int24",
+          "name": "tick",
+          "type": "int24"
+        }
+      ],
+      "name": "Initialize",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": false,
+          "internalType": "address",
+          "name": "sender",
+          "type": "address"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "owner",
+          "type": "address"
+        },
+        {
+          "indexed": true,
+          "internalType": "int24",
+          "name": "tickLower",
+          "type": "int24"
+        },
+        {
+          "indexed": true,
+          "internalType": "int24",
+          "name": "tickUpper",
+          "type": "int24"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint128",
+          "name": "amount",
+          "type": "uint128"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "amount0",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "amount1",
+          "type": "uint256"
+        }
+      ],
+      "name": "Mint",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "sender",
+          "type": "address"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "recipient",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "int256",
+          "name": "amount0",
+          "type": "int256"
+        },
+        {
+          "indexed": false,
+          "internalType": "int256",
+          "name": "amount1",
+          "type": "int256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint160",
+          "name": "sqrtPriceX96",
+          "type": "uint160"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint128",
+          "name": "liquidity",
+          "type": "uint128"
+        },
+        {
+          "indexed": false,
+          "internalType": "int24",
+          "name": "tick",
+          "type": "int24"
+        }
+      ],
+      "name": "Swap",
+      "type": "event"
+    },
+    {
+      "inputs": [],
+      "name": "balance0",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "balance1",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "int24",
+          "name": "tickLower",
+          "type": "int24"
+        },
+        {
+          "internalType": "int24",
+          "name": "tickUpper",
+          "type": "int24"
+        },
+        {
+          "internalType": "uint128",
+          "name": "amount",
+          "type": "uint128"
+        }
+      ],
+      "name": "burn",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "amount0",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "amount1",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "callbackContract",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "factory",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "fee",
+      "outputs": [
+        {
+          "internalType": "uint24",
+          "name": "",
+          "type": "uint24"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "feeGrowthGlobal0X128",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "feeGrowthGlobal1X128",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint160",
+          "name": "sqrtPriceX96",
+          "type": "uint160"
+        }
+      ],
+      "name": "initialize",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "liquidity",
+      "outputs": [
+        {
+          "internalType": "uint128",
+          "name": "",
+          "type": "uint128"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "recipient",
+          "type": "address"
+        },
+        {
+          "internalType": "int24",
+          "name": "tickLower",
+          "type": "int24"
+        },
+        {
+          "internalType": "int24",
+          "name": "tickUpper",
+          "type": "int24"
+        },
+        {
+          "internalType": "uint128",
+          "name": "amount",
+          "type": "uint128"
+        },
+        {
+          "internalType": "bytes",
+          "name": "data",
+          "type": "bytes"
+        }
+      ],
+      "name": "mint",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "amount0",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "amount1",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "name": "observations",
+      "outputs": [
+        {
+          "internalType": "uint32",
+          "name": "blockTimestamp",
+          "type": "uint32"
+        },
+        {
+          "internalType": "int56",
+          "name": "tickCumulative",
+          "type": "int56"
+        },
+        {
+          "internalType": "bool",
+          "name": "initialized",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "",
+          "type": "bytes32"
+        }
+      ],
+      "name": "positions",
+      "outputs": [
+        {
+          "internalType": "uint128",
+          "name": "liquidity",
+          "type": "uint128"
+        },
+        {
+          "internalType": "uint256",
+          "name": "feeGrowthInside0LastX128",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "feeGrowthInside1LastX128",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint128",
+          "name": "tokensOwed0",
+          "type": "uint128"
+        },
+        {
+          "internalType": "uint128",
+          "name": "tokensOwed1",
+          "type": "uint128"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "protocolFees0",
+      "outputs": [
+        {
+          "internalType": "uint128",
+          "name": "",
+          "type": "uint128"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "protocolFees1",
+      "outputs": [
+        {
+          "internalType": "uint128",
+          "name": "",
+          "type": "uint128"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "_callbackContract",
+          "type": "address"
+        }
+      ],
+      "name": "setCallback",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "slot0",
+      "outputs": [
+        {
+          "internalType": "uint160",
+          "name": "sqrtPriceX96",
+          "type": "uint160"
+        },
+        {
+          "internalType": "int24",
+          "name": "tick",
+          "type": "int24"
+        },
+        {
+          "internalType": "uint16",
+          "name": "observationIndex",
+          "type": "uint16"
+        },
+        {
+          "internalType": "uint16",
+          "name": "observationCardinality",
+          "type": "uint16"
+        },
+        {
+          "internalType": "uint16",
+          "name": "observationCardinalityNext",
+          "type": "uint16"
+        },
+        {
+          "internalType": "uint8",
+          "name": "feeProtocol",
+          "type": "uint8"
+        },
+        {
+          "internalType": "bool",
+          "name": "unlocked",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "recipient",
+          "type": "address"
+        },
+        {
+          "internalType": "bool",
+          "name": "zeroForOne",
+          "type": "bool"
+        },
+        {
+          "internalType": "int256",
+          "name": "amountSpecified",
+          "type": "int256"
+        },
+        {
+          "internalType": "uint160",
+          "name": "",
+          "type": "uint160"
+        },
+        {
+          "internalType": "bytes",
+          "name": "data",
+          "type": "bytes"
+        }
+      ],
+      "name": "swap",
+      "outputs": [
+        {
+          "internalType": "int256",
+          "name": "amount0",
+          "type": "int256"
+        },
+        {
+          "internalType": "int256",
+          "name": "amount1",
+          "type": "int256"
+        }
+      ],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "tickSpacing",
+      "outputs": [
+        {
+          "internalType": "int24",
+          "name": "",
+          "type": "int24"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "int24",
+          "name": "",
+          "type": "int24"
+        }
+      ],
+      "name": "ticks",
+      "outputs": [
+        {
+          "internalType": "uint128",
+          "name": "liquidityGross",
+          "type": "uint128"
+        },
+        {
+          "internalType": "int128",
+          "name": "liquidityNet",
+          "type": "int128"
+        },
+        {
+          "internalType": "bool",
+          "name": "initialized",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "token0",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "token1",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "transactionHash": "0x2ec9eb9655b86c182f02cec417180a14a4819fe387ebc0a49de7c48f34662e93",
+  "receipt": {
+    "to": null,
+    "from": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "contractAddress": "0xA51c1fc2f0D1a1b8494Ed1FE312d7C3a78Ed91C0",
+    "transactionIndex": 0,
+    "gasUsed": "1610760",
+    "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "blockHash": "0x6f291b4b28fe2a6e8645fee688ea6ec089ff8e306e9a87ca1bfcaf0b6196e061",
+    "transactionHash": "0x2ec9eb9655b86c182f02cec417180a14a4819fe387ebc0a49de7c48f34662e93",
+    "logs": [],
+    "blockNumber": 13,
+    "cumulativeGasUsed": "1610760",
+    "status": 1,
+    "byzantium": true
+  },
+  "args": [
+    "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+    "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+    10000,
+    200
+  ],
+  "numDeployments": 1,
+  "solcInputHash": "708681966e2f30a4adf1370c0d9c4972",
+  "metadata": "{\"compiler\":{\"version\":\"0.8.28+commit.7893614a\"},\"language\":\"Solidity\",\"output\":{\"abi\":[{\"inputs\":[{\"internalType\":\"address\",\"name\":\"_factory\",\"type\":\"address\"},{\"internalType\":\"address\",\"name\":\"_token0\",\"type\":\"address\"},{\"internalType\":\"address\",\"name\":\"_token1\",\"type\":\"address\"},{\"internalType\":\"uint24\",\"name\":\"_fee\",\"type\":\"uint24\"},{\"internalType\":\"int24\",\"name\":\"_tickSpacing\",\"type\":\"int24\"}],\"stateMutability\":\"nonpayable\",\"type\":\"constructor\"},{\"inputs\":[],\"name\":\"ReentrancyGuardReentrantCall\",\"type\":\"error\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"owner\",\"type\":\"address\"},{\"indexed\":true,\"internalType\":\"int24\",\"name\":\"tickLower\",\"type\":\"int24\"},{\"indexed\":true,\"internalType\":\"int24\",\"name\":\"tickUpper\",\"type\":\"int24\"},{\"indexed\":false,\"internalType\":\"uint128\",\"name\":\"amount\",\"type\":\"uint128\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"amount0\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"amount1\",\"type\":\"uint256\"}],\"name\":\"Burn\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"recipient\",\"type\":\"address\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"amount0\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"amount1\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"paid0\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"paid1\",\"type\":\"uint256\"}],\"name\":\"Flash\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":false,\"internalType\":\"uint160\",\"name\":\"sqrtPriceX96\",\"type\":\"uint160\"},{\"indexed\":false,\"internalType\":\"int24\",\"name\":\"tick\",\"type\":\"int24\"}],\"name\":\"Initialize\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":false,\"internalType\":\"address\",\"name\":\"sender\",\"type\":\"address\"},{\"indexed\":true,\"internalType\":\"address\",\"name\":\"owner\",\"type\":\"address\"},{\"indexed\":true,\"internalType\":\"int24\",\"name\":\"tickLower\",\"type\":\"int24\"},{\"indexed\":true,\"internalType\":\"int24\",\"name\":\"tickUpper\",\"type\":\"int24\"},{\"indexed\":false,\"internalType\":\"uint128\",\"name\":\"amount\",\"type\":\"uint128\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"amount0\",\"type\":\"uint256\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"amount1\",\"type\":\"uint256\"}],\"name\":\"Mint\",\"type\":\"event\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":true,\"internalType\":\"address\",\"name\":\"sender\",\"type\":\"address\"},{\"indexed\":true,\"internalType\":\"address\",\"name\":\"recipient\",\"type\":\"address\"},{\"indexed\":false,\"internalType\":\"int256\",\"name\":\"amount0\",\"type\":\"int256\"},{\"indexed\":false,\"internalType\":\"int256\",\"name\":\"amount1\",\"type\":\"int256\"},{\"indexed\":false,\"internalType\":\"uint160\",\"name\":\"sqrtPriceX96\",\"type\":\"uint160\"},{\"indexed\":false,\"internalType\":\"uint128\",\"name\":\"liquidity\",\"type\":\"uint128\"},{\"indexed\":false,\"internalType\":\"int24\",\"name\":\"tick\",\"type\":\"int24\"}],\"name\":\"Swap\",\"type\":\"event\"},{\"inputs\":[],\"name\":\"balance0\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"balance1\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"int24\",\"name\":\"tickLower\",\"type\":\"int24\"},{\"internalType\":\"int24\",\"name\":\"tickUpper\",\"type\":\"int24\"},{\"internalType\":\"uint128\",\"name\":\"amount\",\"type\":\"uint128\"}],\"name\":\"burn\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"amount0\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"amount1\",\"type\":\"uint256\"}],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"callbackContract\",\"outputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"factory\",\"outputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"fee\",\"outputs\":[{\"internalType\":\"uint24\",\"name\":\"\",\"type\":\"uint24\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"feeGrowthGlobal0X128\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"feeGrowthGlobal1X128\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint160\",\"name\":\"sqrtPriceX96\",\"type\":\"uint160\"}],\"name\":\"initialize\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"liquidity\",\"outputs\":[{\"internalType\":\"uint128\",\"name\":\"\",\"type\":\"uint128\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"recipient\",\"type\":\"address\"},{\"internalType\":\"int24\",\"name\":\"tickLower\",\"type\":\"int24\"},{\"internalType\":\"int24\",\"name\":\"tickUpper\",\"type\":\"int24\"},{\"internalType\":\"uint128\",\"name\":\"amount\",\"type\":\"uint128\"},{\"internalType\":\"bytes\",\"name\":\"data\",\"type\":\"bytes\"}],\"name\":\"mint\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"amount0\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"amount1\",\"type\":\"uint256\"}],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"name\":\"observations\",\"outputs\":[{\"internalType\":\"uint32\",\"name\":\"blockTimestamp\",\"type\":\"uint32\"},{\"internalType\":\"int56\",\"name\":\"tickCumulative\",\"type\":\"int56\"},{\"internalType\":\"bool\",\"name\":\"initialized\",\"type\":\"bool\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"bytes32\",\"name\":\"\",\"type\":\"bytes32\"}],\"name\":\"positions\",\"outputs\":[{\"internalType\":\"uint128\",\"name\":\"liquidity\",\"type\":\"uint128\"},{\"internalType\":\"uint256\",\"name\":\"feeGrowthInside0LastX128\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"feeGrowthInside1LastX128\",\"type\":\"uint256\"},{\"internalType\":\"uint128\",\"name\":\"tokensOwed0\",\"type\":\"uint128\"},{\"internalType\":\"uint128\",\"name\":\"tokensOwed1\",\"type\":\"uint128\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"protocolFees0\",\"outputs\":[{\"internalType\":\"uint128\",\"name\":\"\",\"type\":\"uint128\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"protocolFees1\",\"outputs\":[{\"internalType\":\"uint128\",\"name\":\"\",\"type\":\"uint128\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"_callbackContract\",\"type\":\"address\"}],\"name\":\"setCallback\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"slot0\",\"outputs\":[{\"internalType\":\"uint160\",\"name\":\"sqrtPriceX96\",\"type\":\"uint160\"},{\"internalType\":\"int24\",\"name\":\"tick\",\"type\":\"int24\"},{\"internalType\":\"uint16\",\"name\":\"observationIndex\",\"type\":\"uint16\"},{\"internalType\":\"uint16\",\"name\":\"observationCardinality\",\"type\":\"uint16\"},{\"internalType\":\"uint16\",\"name\":\"observationCardinalityNext\",\"type\":\"uint16\"},{\"internalType\":\"uint8\",\"name\":\"feeProtocol\",\"type\":\"uint8\"},{\"internalType\":\"bool\",\"name\":\"unlocked\",\"type\":\"bool\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"recipient\",\"type\":\"address\"},{\"internalType\":\"bool\",\"name\":\"zeroForOne\",\"type\":\"bool\"},{\"internalType\":\"int256\",\"name\":\"amountSpecified\",\"type\":\"int256\"},{\"internalType\":\"uint160\",\"name\":\"\",\"type\":\"uint160\"},{\"internalType\":\"bytes\",\"name\":\"data\",\"type\":\"bytes\"}],\"name\":\"swap\",\"outputs\":[{\"internalType\":\"int256\",\"name\":\"amount0\",\"type\":\"int256\"},{\"internalType\":\"int256\",\"name\":\"amount1\",\"type\":\"int256\"}],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"tickSpacing\",\"outputs\":[{\"internalType\":\"int24\",\"name\":\"\",\"type\":\"int24\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"int24\",\"name\":\"\",\"type\":\"int24\"}],\"name\":\"ticks\",\"outputs\":[{\"internalType\":\"uint128\",\"name\":\"liquidityGross\",\"type\":\"uint128\"},{\"internalType\":\"int128\",\"name\":\"liquidityNet\",\"type\":\"int128\"},{\"internalType\":\"bool\",\"name\":\"initialized\",\"type\":\"bool\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"token0\",\"outputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"token1\",\"outputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"}],\"devdoc\":{\"details\":\"\\u8fd9\\u662f\\u4e00\\u4e2a\\u7b80\\u5316\\u7684Uniswap V3\\u6c60\\u5408\\u7ea6\\u5b9e\\u73b0\\uff0c\\u7528\\u4e8e\\u6d4b\\u8bd5\\u548c\\u5b66\\u4e60\\u76ee\\ufffd? \\u5305\\u542b\\u4e86V3\\u7684\\u6838\\u5fc3\\u6982\\u5ff5\\u4f46\\u7b80\\u5316\\u4e86\\u590d\\u6742\\u7684\\u6570\\u5b66\\u8ba1\\ufffd?\",\"errors\":{\"ReentrancyGuardReentrantCall()\":[{\"details\":\"Unauthorized reentrant call.\"}]},\"kind\":\"dev\",\"methods\":{\"balance0()\":{\"details\":\"\\u83b7\\u53d6\\u4ee3\\u5e010\\u4f59\\u989d\"},\"balance1()\":{\"details\":\"\\u83b7\\u53d6\\u4ee3\\u5e011\\u4f59\\u989d\"},\"burn(int24,int24,uint128)\":{\"details\":\"\\u79fb\\u9664\\u6d41\\u52a8\\ufffd?\"},\"constructor\":{\"details\":\"\\u6784\\u9020\\u51fd\\ufffd?\"},\"initialize(uint160)\":{\"details\":\"\\u521d\\u59cb\\u5316\\u6c60\\ufffd?\"},\"mint(address,int24,int24,uint128,bytes)\":{\"details\":\"\\u6dfb\\u52a0\\u6d41\\u52a8\\ufffd?\"},\"setCallback(address)\":{\"details\":\"\\u8bbe\\u7f6e\\u56de\\u8c03\\u5408\\u7ea6\\u5730\\u5740\",\"params\":{\"_callbackContract\":\"\\u56de\\u8c03\\u5408\\u7ea6\\u5730\\u5740\"}},\"swap(address,bool,int256,uint160,bytes)\":{\"details\":\"\\u6267\\u884c\\u4ee3\\u5e01\\u4ea4\\u6362\"}},\"title\":\"UniswapV3Pool (\\u7b80\\u5316\\u6d4b\\u8bd5\\u7248)\",\"version\":1},\"userdoc\":{\"kind\":\"user\",\"methods\":{},\"version\":1}},\"settings\":{\"compilationTarget\":{\"contracts/UniswapV3Pool.sol\":\"UniswapV3Pool\"},\"evmVersion\":\"paris\",\"libraries\":{},\"metadata\":{\"bytecodeHash\":\"ipfs\",\"useLiteralContent\":true},\"optimizer\":{\"enabled\":true,\"runs\":200},\"remappings\":[]},\"sources\":{\"@openzeppelin/contracts/token/ERC20/IERC20.sol\":{\"content\":\"// SPDX-License-Identifier: MIT\\n// OpenZeppelin Contracts (last updated v5.4.0) (token/ERC20/IERC20.sol)\\n\\npragma solidity >=0.4.16;\\n\\n/**\\n * @dev Interface of the ERC-20 standard as defined in the ERC.\\n */\\ninterface IERC20 {\\n    /**\\n     * @dev Emitted when `value` tokens are moved from one account (`from`) to\\n     * another (`to`).\\n     *\\n     * Note that `value` may be zero.\\n     */\\n    event Transfer(address indexed from, address indexed to, uint256 value);\\n\\n    /**\\n     * @dev Emitted when the allowance of a `spender` for an `owner` is set by\\n     * a call to {approve}. `value` is the new allowance.\\n     */\\n    event Approval(address indexed owner, address indexed spender, uint256 value);\\n\\n    /**\\n     * @dev Returns the value of tokens in existence.\\n     */\\n    function totalSupply() external view returns (uint256);\\n\\n    /**\\n     * @dev Returns the value of tokens owned by `account`.\\n     */\\n    function balanceOf(address account) external view returns (uint256);\\n\\n    /**\\n     * @dev Moves a `value` amount of tokens from the caller's account to `to`.\\n     *\\n     * Returns a boolean value indicating whether the operation succeeded.\\n     *\\n     * Emits a {Transfer} event.\\n     */\\n    function transfer(address to, uint256 value) external returns (bool);\\n\\n    /**\\n     * @dev Returns the remaining number of tokens that `spender` will be\\n     * allowed to spend on behalf of `owner` through {transferFrom}. This is\\n     * zero by default.\\n     *\\n     * This value changes when {approve} or {transferFrom} are called.\\n     */\\n    function allowance(address owner, address spender) external view returns (uint256);\\n\\n    /**\\n     * @dev Sets a `value` amount of tokens as the allowance of `spender` over the\\n     * caller's tokens.\\n     *\\n     * Returns a boolean value indicating whether the operation succeeded.\\n     *\\n     * IMPORTANT: Beware that changing an allowance with this method brings the risk\\n     * that someone may use both the old and the new allowance by unfortunate\\n     * transaction ordering. One possible solution to mitigate this race\\n     * condition is to first reduce the spender's allowance to 0 and set the\\n     * desired value afterwards:\\n     * https://github.com/ethereum/EIPs/issues/20#issuecomment-263524729\\n     *\\n     * Emits an {Approval} event.\\n     */\\n    function approve(address spender, uint256 value) external returns (bool);\\n\\n    /**\\n     * @dev Moves a `value` amount of tokens from `from` to `to` using the\\n     * allowance mechanism. `value` is then deducted from the caller's\\n     * allowance.\\n     *\\n     * Returns a boolean value indicating whether the operation succeeded.\\n     *\\n     * Emits a {Transfer} event.\\n     */\\n    function transferFrom(address from, address to, uint256 value) external returns (bool);\\n}\\n\",\"keccak256\":\"0x74ed01eb66b923d0d0cfe3be84604ac04b76482a55f9dd655e1ef4d367f95bc2\",\"license\":\"MIT\"},\"@openzeppelin/contracts/utils/ReentrancyGuard.sol\":{\"content\":\"// SPDX-License-Identifier: MIT\\n// OpenZeppelin Contracts (last updated v5.1.0) (utils/ReentrancyGuard.sol)\\n\\npragma solidity ^0.8.20;\\n\\n/**\\n * @dev Contract module that helps prevent reentrant calls to a function.\\n *\\n * Inheriting from `ReentrancyGuard` will make the {nonReentrant} modifier\\n * available, which can be applied to functions to make sure there are no nested\\n * (reentrant) calls to them.\\n *\\n * Note that because there is a single `nonReentrant` guard, functions marked as\\n * `nonReentrant` may not call one another. This can be worked around by making\\n * those functions `private`, and then adding `external` `nonReentrant` entry\\n * points to them.\\n *\\n * TIP: If EIP-1153 (transient storage) is available on the chain you're deploying at,\\n * consider using {ReentrancyGuardTransient} instead.\\n *\\n * TIP: If you would like to learn more about reentrancy and alternative ways\\n * to protect against it, check out our blog post\\n * https://blog.openzeppelin.com/reentrancy-after-istanbul/[Reentrancy After Istanbul].\\n */\\nabstract contract ReentrancyGuard {\\n    // Booleans are more expensive than uint256 or any type that takes up a full\\n    // word because each write operation emits an extra SLOAD to first read the\\n    // slot's contents, replace the bits taken up by the boolean, and then write\\n    // back. This is the compiler's defense against contract upgrades and\\n    // pointer aliasing, and it cannot be disabled.\\n\\n    // The values being non-zero value makes deployment a bit more expensive,\\n    // but in exchange the refund on every call to nonReentrant will be lower in\\n    // amount. Since refunds are capped to a percentage of the total\\n    // transaction's gas, it is best to keep them low in cases like this one, to\\n    // increase the likelihood of the full refund coming into effect.\\n    uint256 private constant NOT_ENTERED = 1;\\n    uint256 private constant ENTERED = 2;\\n\\n    uint256 private _status;\\n\\n    /**\\n     * @dev Unauthorized reentrant call.\\n     */\\n    error ReentrancyGuardReentrantCall();\\n\\n    constructor() {\\n        _status = NOT_ENTERED;\\n    }\\n\\n    /**\\n     * @dev Prevents a contract from calling itself, directly or indirectly.\\n     * Calling a `nonReentrant` function from another `nonReentrant`\\n     * function is not supported. It is possible to prevent this from happening\\n     * by making the `nonReentrant` function external, and making it call a\\n     * `private` function that does the actual work.\\n     */\\n    modifier nonReentrant() {\\n        _nonReentrantBefore();\\n        _;\\n        _nonReentrantAfter();\\n    }\\n\\n    function _nonReentrantBefore() private {\\n        // On the first call to nonReentrant, _status will be NOT_ENTERED\\n        if (_status == ENTERED) {\\n            revert ReentrancyGuardReentrantCall();\\n        }\\n\\n        // Any calls to nonReentrant after this point will fail\\n        _status = ENTERED;\\n    }\\n\\n    function _nonReentrantAfter() private {\\n        // By storing the original value once again, a refund is triggered (see\\n        // https://eips.ethereum.org/EIPS/eip-2200)\\n        _status = NOT_ENTERED;\\n    }\\n\\n    /**\\n     * @dev Returns true if the reentrancy guard is currently set to \\\"entered\\\", which indicates there is a\\n     * `nonReentrant` function in the call stack.\\n     */\\n    function _reentrancyGuardEntered() internal view returns (bool) {\\n        return _status == ENTERED;\\n    }\\n}\\n\",\"keccak256\":\"0x11a5a79827df29e915a12740caf62fe21ebe27c08c9ae3e09abe9ee3ba3866d3\",\"license\":\"MIT\"},\"contracts/UniswapV3Pool.sol\":{\"content\":\"// SPDX-License-Identifier: MIT\\r\\npragma solidity ^0.8.0;\\r\\n\\r\\nimport \\\"@openzeppelin/contracts/token/ERC20/IERC20.sol\\\";\\r\\nimport \\\"@openzeppelin/contracts/utils/ReentrancyGuard.sol\\\";\\r\\n\\r\\n/**\\r\\n * @title UniswapV3Pool (\\u7b80\\u5316\\u6d4b\\u8bd5\\u7248)\\r\\n * @dev \\u8fd9\\u662f\\u4e00\\u4e2a\\u7b80\\u5316\\u7684Uniswap V3\\u6c60\\u5408\\u7ea6\\u5b9e\\u73b0\\uff0c\\u7528\\u4e8e\\u6d4b\\u8bd5\\u548c\\u5b66\\u4e60\\u76ee\\ufffd?\\r\\n * \\u5305\\u542b\\u4e86V3\\u7684\\u6838\\u5fc3\\u6982\\u5ff5\\u4f46\\u7b80\\u5316\\u4e86\\u590d\\u6742\\u7684\\u6570\\u5b66\\u8ba1\\ufffd?\\r\\n */\\r\\ncontract UniswapV3Pool is ReentrancyGuard {\\r\\n    // \\u6c60\\u5b50\\u4e0d\\u53ef\\u53d8\\u53c2\\ufffd?\\r\\n    address public immutable factory;    // \\u5de5\\u5382\\u5408\\u7ea6\\u5730\\u5740\\r\\n    address public immutable token0;     // \\u4ee3\\u5e010\\u5730\\u5740\\r\\n    address public immutable token1;     // \\u4ee3\\u5e011\\u5730\\u5740\\r\\n    uint24 public immutable fee;        // \\u8d39\\u7387\\uff08\\u4ee5\\u767e\\u4e07\\u5206\\u4e4b\\u4e00\\u4e3a\\u5355\\u4f4d\\uff09\\r\\n    int24 public immutable tickSpacing; // tick\\u95f4\\u8ddd\\r\\n\\r\\n    // \\u56de\\u8c03\\u5408\\u7ea6\\u5730\\u5740\\r\\n    address public callbackContract;\\r\\n\\r\\n    // \\u6c60\\u5b50\\u72b6\\ufffd?\\r\\n    struct Slot0 {\\r\\n        uint160 sqrtPriceX96;           // \\u5f53\\u524d\\u4ef7\\u683c\\u7684\\u5e73\\u65b9\\u6839\\ufffd?6\\u4f4d\\u5b9a\\u70b9\\u6570\\ufffd?\\r\\n        int24 tick;                     // \\u5f53\\u524dtick\\r\\n        uint16 observationIndex;        // \\u89c2\\u5bdf\\u6570\\u7ec4\\u7684\\u5f53\\u524d\\u7d22\\ufffd?\\r\\n        uint16 observationCardinality;  // \\u89c2\\u5bdf\\u6570\\u7ec4\\u7684\\u5f53\\u524d\\u57fa\\ufffd?\\r\\n        uint16 observationCardinalityNext; // \\u89c2\\u5bdf\\u6570\\u7ec4\\u7684\\u4e0b\\u4e00\\u4e2a\\u57fa\\ufffd?\\r\\n        uint8 feeProtocol;              // \\u534f\\u8bae\\u8d39\\u7528\\r\\n        bool unlocked;                  // \\u91cd\\u5165\\ufffd?\\r\\n    }\\r\\n    Slot0 public slot0;\\r\\n\\r\\n    // \\u8d39\\u7528\\u589e\\u957f\\u5168\\u5c40\\u53d8\\u91cf\\r\\n    uint256 public feeGrowthGlobal0X128; // \\u4ee3\\u5e010\\u7684\\u6bcf\\u5355\\u4f4d\\u6d41\\u52a8\\u6027\\u7d2f\\u79ef\\u8d39\\ufffd?\\r\\n    uint256 public feeGrowthGlobal1X128; // \\u4ee3\\u5e011\\u7684\\u6bcf\\u5355\\u4f4d\\u6d41\\u52a8\\u6027\\u7d2f\\u79ef\\u8d39\\ufffd?\\r\\n\\r\\n    // \\u534f\\u8bae\\u8d39\\u7528\\u7d2f\\u79ef\\r\\n    uint128 public protocolFees0; // \\u4ee3\\u5e010\\u7684\\u534f\\u8bae\\u8d39\\ufffd?\\r\\n    uint128 public protocolFees1; // \\u4ee3\\u5e011\\u7684\\u534f\\u8bae\\u8d39\\ufffd?\\r\\n\\r\\n    // \\u6d41\\u52a8\\ufffd?\\r\\n    uint128 public liquidity; // \\u5f53\\u524d\\u53ef\\u7528\\u6d41\\u52a8\\ufffd?\\r\\n\\r\\n    // tick\\u4fe1\\u606f\\u6620\\u5c04\\uff08\\u7b80\\u5316\\u7248\\ufffd?\\r\\n    mapping(int24 => TickInfo) public ticks;\\r\\n    \\r\\n    // \\u6d41\\u52a8\\u6027\\u4f4d\\u7f6e\\u4fe1\\u606f\\uff08\\u7b80\\u5316\\u7248\\ufffd?\\r\\n    mapping(bytes32 => PositionInfo) public positions;\\r\\n\\r\\n    // \\u89c2\\u5bdf\\u6570\\u7ec4\\uff08\\u7b80\\u5316\\u7248\\ufffd?\\r\\n    mapping(uint256 => Observation) public observations;\\r\\n\\r\\n    // \\u7ed3\\u6784\\u4f53\\u5b9a\\ufffd?\\r\\n    struct TickInfo {\\r\\n        uint128 liquidityGross;          // \\u5728\\u6b64tick\\u5904\\u7684\\u603b\\u6d41\\u52a8\\ufffd?\\r\\n        int128 liquidityNet;             // \\u8de8\\u8d8a\\u6b64tick\\u65f6\\u6d41\\u52a8\\u6027\\u7684\\u51c0\\u53d8\\u5316\\r\\n        bool initialized;                // \\u6b64tick\\u662f\\u5426\\u5df2\\u521d\\u59cb\\u5316\\r\\n    }\\r\\n\\r\\n    struct PositionInfo {\\r\\n        uint128 liquidity;               // \\u6b64\\u4f4d\\u7f6e\\u7684\\u6d41\\u52a8\\u6027\\u6570\\ufffd?\\r\\n        uint256 feeGrowthInside0LastX128; // \\u4ee3\\u5e010\\u5728\\u6b64\\u4f4d\\u7f6e\\u5185\\u7684\\u6700\\u540e\\u8d39\\u7528\\u589e\\ufffd?\\r\\n        uint256 feeGrowthInside1LastX128; // \\u4ee3\\u5e011\\u5728\\u6b64\\u4f4d\\u7f6e\\u5185\\u7684\\u6700\\u540e\\u8d39\\u7528\\u589e\\ufffd?\\r\\n        uint128 tokensOwed0;             // \\u6b20\\u6b64\\u4f4d\\u7f6e\\u7684\\u4ee3\\ufffd?\\u8d39\\u7528\\r\\n        uint128 tokensOwed1;             // \\u6b20\\u6b64\\u4f4d\\u7f6e\\u7684\\u4ee3\\ufffd?\\u8d39\\u7528\\r\\n    }\\r\\n\\r\\n    struct Observation {\\r\\n        uint32 blockTimestamp;\\r\\n        int56 tickCumulative;\\r\\n        bool initialized;\\r\\n    }\\r\\n\\r\\n    // \\u4e8b\\u4ef6\\u5b9a\\u4e49\\r\\n    event Initialize(uint160 sqrtPriceX96, int24 tick);\\r\\n    event Mint(\\r\\n        address sender,\\r\\n        address indexed owner,\\r\\n        int24 indexed tickLower,\\r\\n        int24 indexed tickUpper,\\r\\n        uint128 amount,\\r\\n        uint256 amount0,\\r\\n        uint256 amount1\\r\\n    );\\r\\n    event Burn(\\r\\n        address indexed owner,\\r\\n        int24 indexed tickLower,\\r\\n        int24 indexed tickUpper,\\r\\n        uint128 amount,\\r\\n        uint256 amount0,\\r\\n        uint256 amount1\\r\\n    );\\r\\n    event Swap(\\r\\n        address indexed sender,\\r\\n        address indexed recipient,\\r\\n        int256 amount0,\\r\\n        int256 amount1,\\r\\n        uint160 sqrtPriceX96,\\r\\n        uint128 liquidity,\\r\\n        int24 tick\\r\\n    );\\r\\n    event Flash(\\r\\n        address indexed recipient,\\r\\n        uint256 amount0,\\r\\n        uint256 amount1,\\r\\n        uint256 paid0,\\r\\n        uint256 paid1\\r\\n    );\\r\\n\\r\\n    // \\u4fee\\u9970\\ufffd?\\r\\n    modifier lock() {\\r\\n        require(slot0.unlocked, \\\"LOK\\\");\\r\\n        slot0.unlocked = false;\\r\\n        _;\\r\\n        slot0.unlocked = true;\\r\\n    }\\r\\n\\r\\n    /**\\r\\n     * @dev \\u6784\\u9020\\u51fd\\ufffd?\\r\\n     */\\r\\n    constructor(\\r\\n        address _factory,\\r\\n        address _token0,\\r\\n        address _token1,\\r\\n        uint24 _fee,\\r\\n        int24 _tickSpacing\\r\\n    ) {\\r\\n        factory = _factory;\\r\\n        token0 = _token0;\\r\\n        token1 = _token1;\\r\\n        fee = _fee;\\r\\n        tickSpacing = _tickSpacing;\\r\\n        slot0.unlocked = true;\\r\\n    }\\r\\n\\r\\n    /**\\r\\n     * @dev \\u8bbe\\u7f6e\\u56de\\u8c03\\u5408\\u7ea6\\u5730\\u5740\\r\\n     * @param _callbackContract \\u56de\\u8c03\\u5408\\u7ea6\\u5730\\u5740\\r\\n     */\\r\\n    function setCallback(address _callbackContract) external {\\r\\n        callbackContract = _callbackContract;\\r\\n    }\\r\\n\\r\\n    /**\\r\\n     * @dev \\u521d\\u59cb\\u5316\\u6c60\\ufffd?\\r\\n     */\\r\\n    function initialize(uint160 sqrtPriceX96) external {\\r\\n        require(slot0.sqrtPriceX96 == 0, \\\"AI\\\");\\r\\n        \\r\\n        slot0.sqrtPriceX96 = sqrtPriceX96;\\r\\n        slot0.tick = _getTickAtSqrtRatio(sqrtPriceX96);\\r\\n        \\r\\n        emit Initialize(sqrtPriceX96, slot0.tick);\\r\\n    }\\r\\n\\r\\n    /**\\r\\n     * @dev \\u6dfb\\u52a0\\u6d41\\u52a8\\ufffd?\\r\\n     */\\r\\n    function mint(\\r\\n        address recipient,\\r\\n        int24 tickLower,\\r\\n        int24 tickUpper,\\r\\n        uint128 amount,\\r\\n        bytes calldata data\\r\\n    ) external lock nonReentrant returns (uint256 amount0, uint256 amount1) {\\r\\n        require(amount > 0, \\\"Invalid amount\\\");\\r\\n        require(tickLower < tickUpper, \\\"Invalid tick range\\\");\\r\\n        require(tickLower % tickSpacing == 0, \\\"Invalid lower tick\\\");\\r\\n        require(tickUpper % tickSpacing == 0, \\\"Invalid upper tick\\\");\\r\\n\\r\\n        // \\u6781\\u7b80\\u5316\\u7684\\u6d41\\u52a8\\u6027\\u8ba1\\ufffd?(\\u7528\\u4e8e\\u6d4b\\u8bd5\\u76ee\\u7684)\\r\\n        // \\u8fd4\\u56de\\u56fa\\u5b9a\\u7684\\u5c0f\\u6570\\u91cf\\uff0c\\u907f\\u514d\\u590d\\u6742\\u7684\\u6570\\u5b66\\u8ba1\\u7b97\\r\\n        amount0 = uint256(amount) / 100; // 1%\\u7684amount0\\r\\n        amount1 = uint256(amount) / 100; // 1%\\u7684amount1\\r\\n\\r\\n        // \\u66f4\\u65b0\\u4f4d\\u7f6e\\r\\n        bytes32 positionKey = keccak256(abi.encodePacked(recipient, tickLower, tickUpper));\\r\\n        PositionInfo storage position = positions[positionKey];\\r\\n        position.liquidity += amount;\\r\\n\\r\\n        // \\u66f4\\u65b0\\u5168\\u5c40\\u6d41\\u52a8\\ufffd?\\r\\n        if (tickLower <= slot0.tick && slot0.tick < tickUpper) {\\r\\n            liquidity += amount;\\r\\n        }\\r\\n\\r\\n        // \\u6267\\u884c\\u56de\\u8c03\\u4ee5\\u6536\\u96c6\\u4ee3\\ufffd?\\r\\n        if (callbackContract != address(0)) {\\r\\n            IUniswapV3MintCallback(callbackContract).uniswapV3MintCallback(amount0, amount1, data);\\r\\n        } else {\\r\\n            IUniswapV3MintCallback(msg.sender).uniswapV3MintCallback(amount0, amount1, data);\\r\\n        }\\r\\n\\r\\n        // \\u89e6\\u53d1\\u4e8b\\u4ef6\\r\\n        emit Mint(msg.sender, recipient, tickLower, tickUpper, amount, amount0, amount1);\\r\\n    }\\r\\n\\r\\n    /**\\r\\n     * @dev \\u79fb\\u9664\\u6d41\\u52a8\\ufffd?\\r\\n     */\\r\\n    function burn(\\r\\n        int24 tickLower,\\r\\n        int24 tickUpper,\\r\\n        uint128 amount\\r\\n    ) external lock nonReentrant returns (uint256 amount0, uint256 amount1) {\\r\\n        require(amount > 0, \\\"Invalid amount\\\");\\r\\n\\r\\n        // \\u83b7\\u53d6\\u4f4d\\u7f6e\\r\\n        bytes32 positionKey = keccak256(abi.encodePacked(msg.sender, tickLower, tickUpper));\\r\\n        PositionInfo storage position = positions[positionKey];\\r\\n        require(position.liquidity >= amount, \\\"Insufficient liquidity\\\");\\r\\n\\r\\n        // \\u6781\\u7b80\\u5316\\u7684\\u4ee3\\u5e01\\u8ba1\\u7b97 (\\u7528\\u4e8e\\u6d4b\\u8bd5\\u76ee\\u7684)\\r\\n        amount0 = uint256(amount) / 100;\\r\\n        amount1 = uint256(amount) / 100;\\r\\n\\r\\n        // \\u66f4\\u65b0\\u4f4d\\u7f6e\\r\\n        position.liquidity -= amount;\\r\\n        position.tokensOwed0 += uint128(amount0);\\r\\n        position.tokensOwed1 += uint128(amount1);\\r\\n\\r\\n        // \\u66f4\\u65b0\\u5168\\u5c40\\u6d41\\u52a8\\ufffd?\\r\\n        if (tickLower <= slot0.tick && slot0.tick < tickUpper) {\\r\\n            liquidity -= amount;\\r\\n        }\\r\\n\\r\\n        // \\u8f6c\\u79fb\\u4ee3\\u5e01\\r\\n        if (amount0 > 0) IERC20(token0).transfer(msg.sender, amount0);\\r\\n        if (amount1 > 0) IERC20(token1).transfer(msg.sender, amount1);\\r\\n\\r\\n        // \\u89e6\\u53d1\\u4e8b\\u4ef6\\r\\n        emit Burn(msg.sender, tickLower, tickUpper, amount, amount0, amount1);\\r\\n    }\\r\\n\\r\\n    /**\\r\\n     * @dev \\u6267\\u884c\\u4ee3\\u5e01\\u4ea4\\u6362\\r\\n     */\\r\\n    function swap(\\r\\n        address recipient,\\r\\n        bool zeroForOne,\\r\\n        int256 amountSpecified,\\r\\n        uint160 /* sqrtPriceLimitX96 */,\\r\\n        bytes calldata data\\r\\n    ) external lock nonReentrant returns (int256 amount0, int256 amount1) {\\r\\n        require(amountSpecified != 0, 'AS');\\r\\n        \\r\\n        // \\u7b80\\u5316\\u7684\\u4ea4\\u6362\\u903b\\u8f91\\r\\n        uint256 amountIn = uint256(amountSpecified > 0 ? amountSpecified : -amountSpecified);\\r\\n        uint256 amountOut;\\r\\n\\r\\n        if (zeroForOne) {\\r\\n            // Token0 -> Token1\\r\\n            // \\u7b80\\u5316\\u7684\\u4ef7\\u683c\\u5f71\\u54cd\\u8ba1\\u7b97\\r\\n            amountOut = (amountIn * 997 * IERC20(token1).balanceOf(address(this))) / \\r\\n                       (IERC20(token0).balanceOf(address(this)) * 1000 + amountIn * 997);\\r\\n            \\r\\n            amount0 = int256(amountIn);\\r\\n            amount1 = -int256(amountOut);\\r\\n            \\r\\n            // \\u66f4\\u65b0\\u4ef7\\u683c\\uff08\\u7b80\\u5316\\uff09\\r\\n            slot0.sqrtPriceX96 = uint160(uint256(slot0.sqrtPriceX96) * 995 / 1000);\\r\\n            slot0.tick = _getTickAtSqrtRatio(slot0.sqrtPriceX96);\\r\\n        } else {\\r\\n            // Token1 -> Token0\\r\\n            amountOut = (amountIn * 997 * IERC20(token0).balanceOf(address(this))) / \\r\\n                       (IERC20(token1).balanceOf(address(this)) * 1000 + amountIn * 997);\\r\\n            \\r\\n            amount0 = -int256(amountOut);\\r\\n            amount1 = int256(amountIn);\\r\\n            \\r\\n            // \\u66f4\\u65b0\\u4ef7\\u683c\\uff08\\u7b80\\u5316\\uff09\\r\\n            slot0.sqrtPriceX96 = uint160(uint256(slot0.sqrtPriceX96) * 1005 / 1000);\\r\\n            slot0.tick = _getTickAtSqrtRatio(slot0.sqrtPriceX96);\\r\\n        }\\r\\n\\r\\n        // \\u8f6c\\u79fb\\u8f93\\u51fa\\u4ee3\\u5e01\\r\\n        if (amount0 < 0) IERC20(token0).transfer(recipient, uint256(-amount0));\\r\\n        if (amount1 < 0) IERC20(token1).transfer(recipient, uint256(-amount1));\\r\\n\\r\\n        // \\u6267\\u884c\\u56de\\u8c03\\u4ee5\\u6536\\u96c6\\u8f93\\u5165\\u4ee3\\ufffd?\\r\\n        if (callbackContract != address(0)) {\\r\\n            IUniswapV3SwapCallback(callbackContract).uniswapV3SwapCallback(amount0, amount1, data);\\r\\n        } else {\\r\\n            IUniswapV3SwapCallback(msg.sender).uniswapV3SwapCallback(amount0, amount1, data);\\r\\n        }\\r\\n\\r\\n        // \\u89e6\\u53d1\\u4e8b\\u4ef6\\r\\n        emit Swap(msg.sender, recipient, amount0, amount1, slot0.sqrtPriceX96, liquidity, slot0.tick);\\r\\n    }\\r\\n\\r\\n    /**\\r\\n     * @dev \\u7b80\\u5316\\u7684tick\\u8ba1\\u7b97\\u51fd\\u6570\\r\\n     */\\r\\n    function _getTickAtSqrtRatio(uint160 sqrtPriceX96) internal pure returns (int24 tick) {\\r\\n        // \\u8fd9\\u662f\\u4e00\\u4e2a\\u7b80\\u5316\\u7684\\u5b9e\\u73b0\\uff0c\\u5b9e\\u9645V3\\u4f7f\\u7528\\u590d\\u6742\\u7684\\u6570\\u5b66\\u5e93\\r\\n        if (sqrtPriceX96 < 79228162514264337593543950336) {\\r\\n            return -1000;\\r\\n        } else if (sqrtPriceX96 > 79228162514264337593543950336) {\\r\\n            return 1000;\\r\\n        } else {\\r\\n            return 0;\\r\\n        }\\r\\n    }\\r\\n\\r\\n    /**\\r\\n     * @dev \\u83b7\\u53d6\\u4ee3\\u5e010\\u4f59\\u989d\\r\\n     */\\r\\n    function balance0() external view returns (uint256) {\\r\\n        return IERC20(token0).balanceOf(address(this));\\r\\n    }\\r\\n\\r\\n    /**\\r\\n     * @dev \\u83b7\\u53d6\\u4ee3\\u5e011\\u4f59\\u989d\\r\\n     */\\r\\n    function balance1() external view returns (uint256) {\\r\\n        return IERC20(token1).balanceOf(address(this));\\r\\n    }\\r\\n}\\r\\n\\r\\n/**\\r\\n * @dev \\u56de\\u8c03\\u63a5\\u53e3\\r\\n */\\r\\ninterface IUniswapV3MintCallback {\\r\\n    function uniswapV3MintCallback(uint256 amount0Owed, uint256 amount1Owed, bytes calldata data) external;\\r\\n}\\r\\n\\r\\ninterface IUniswapV3SwapCallback {\\r\\n    function uniswapV3SwapCallback(int256 amount0Delta, int256 amount1Delta, bytes calldata data) external;\\r\\n} \\r\\n\",\"keccak256\":\"0xfdb66145667954142df8297d8cdc0ce1a3727fa22152a4d871132bb5a4c92e50\",\"license\":\"MIT\"}},\"version\":1}",
+  "bytecode": "0x61012060405234801561001157600080fd5b50604051611cfa380380611cfa83398101604081905261003091610093565b60016000556001600160a01b0394851660805292841660a052921660c05262ffffff90911660e052600290810b61010052805460ff60f01b1916600160f01b17905561010e565b80516001600160a01b038116811461008e57600080fd5b919050565b600080600080600060a086880312156100ab57600080fd5b6100b486610077565b94506100c260208701610077565b93506100d060408701610077565b9250606086015162ffffff811681146100e857600080fd5b8092505060808601518060020b811461010057600080fd5b809150509295509295909350565b60805160a05160c05160e05161010051611b546101a66000396000818161045501528181610e170152610e86015260006104b601526000818161048f015281816106d50152818161081101528181610a8d015281816114fe015261160d01526000818161014c01528181610637015281816108af015281816109da01528181610cc20152611465015260006104260152611b546000f3fe608060405234801561001057600080fd5b50600436106101425760003560e01c80638daa63ac116100b8578063d0c93a7c1161007c578063d0c93a7c14610450578063d21220a71461048a578063ddca3f43146104b1578063f3058399146104ec578063f30dba93146104f5578063f637731d1461055f57600080fd5b80638daa63ac146103c9578063a34123a7146103fb578063bd7e2aa41461040e578063c45a015514610421578063c45c4f581461044857600080fd5b80633850c7bd1161010a5780633850c7bd146102595780633c8a7d8d146102ff578063461413191461031257806347d792c51461031b578063514ea4bf1461032e5780636a2a507b146103af57600080fd5b80630dfe168114610147578063128acb081461018b5780631a686502146101b35780631c69ad00146101de578063252c09d7146101f4575b600080fd5b61016e7f000000000000000000000000000000000000000000000000000000000000000081565b6040516001600160a01b0390911681526020015b60405180910390f35b61019e6101993660046117f5565b610572565b60408051928352602083019190915201610182565b6006546101c6906001600160801b031681565b6040516001600160801b039091168152602001610182565b6101e6610caa565b604051908152602001610182565b61023261020236600461187a565b60096020526000908152604090205463ffffffff811690640100000000810460060b90600160581b900460ff1683565b6040805163ffffffff909416845260069290920b6020840152151590820152606001610182565b600280546102ae916001600160a01b03821691600160a01b810490910b9061ffff600160b81b8204811691600160c81b8104821691600160d81b8204169060ff600160e81b8204811691600160f01b90041687565b604080516001600160a01b03909816885260029690960b602088015261ffff94851695870195909552918316606086015291909116608084015260ff1660a0830152151560c082015260e001610182565b61019e61030d3660046118bc565b610d3b565b6101e660045481565b6005546101c6906001600160801b031681565b61037961033c36600461187a565b60086020526000908152604090208054600182015460028301546003909301546001600160801b0392831693919281811691600160801b90041685565b604080516001600160801b039687168152602081019590955284019290925283166060830152909116608082015260a001610182565b6005546101c690600160801b90046001600160801b031681565b6103f96103d736600461190a565b600180546001600160a01b0319166001600160a01b0392909216919091179055565b005b61019e61040936600461192e565b611184565b60015461016e906001600160a01b031681565b61016e7f000000000000000000000000000000000000000000000000000000000000000081565b6101e66115f5565b6104777f000000000000000000000000000000000000000000000000000000000000000081565b60405160029190910b8152602001610182565b61016e7f000000000000000000000000000000000000000000000000000000000000000081565b6104d87f000000000000000000000000000000000000000000000000000000000000000081565b60405162ffffff9091168152602001610182565b6101e660035481565b610535610503366004611971565b600760205260009081526040902080546001909101546001600160801b03821691600160801b9004600f0b9060ff1683565b604080516001600160801b039094168452600f9290920b6020840152151590820152606001610182565b6103f961056d36600461190a565b611644565b6002546000908190600160f01b900460ff166105a95760405162461bcd60e51b81526004016105a09061198c565b60405180910390fd5b6002805460ff60f01b191690556105be611710565b856000036105f35760405162461bcd60e51b8152602060048201526002602482015261415360f01b60448201526064016105a0565b600080871361060a57610605876119bf565b61060c565b865b9050600088156107f057610622826103e56119db565b6040516370a0823160e01b81523060048201527f00000000000000000000000000000000000000000000000000000000000000006001600160a01b0316906370a0823190602401602060405180830381865afa158015610686573d6000803e3d6000fd5b505050506040513d601f19601f820116820180604052508101906106aa91906119f8565b6106b6906103e86119db565b6106c09190611a11565b6040516370a0823160e01b81523060048201527f00000000000000000000000000000000000000000000000000000000000000006001600160a01b0316906370a0823190602401602060405180830381865afa158015610724573d6000803e3d6000fd5b505050506040513d601f19601f8201168201806040525081019061074891906119f8565b610754846103e56119db565b61075e91906119db565b6107689190611a3a565b905081935080610777906119bf565b6002549093506103e890610796906001600160a01b03166103e36119db565b6107a09190611a3a565b600280546001600160a01b0319166001600160a01b039290921691821790556107c89061173a565b6002805462ffffff92909216600160a01b0262ffffff60a01b199092169190911790556109c7565b6107fc826103e56119db565b6040516370a0823160e01b81523060048201527f00000000000000000000000000000000000000000000000000000000000000006001600160a01b0316906370a0823190602401602060405180830381865afa158015610860573d6000803e3d6000fd5b505050506040513d601f19601f8201168201806040525081019061088491906119f8565b610890906103e86119db565b61089a9190611a11565b6040516370a0823160e01b81523060048201527f00000000000000000000000000000000000000000000000000000000000000006001600160a01b0316906370a0823190602401602060405180830381865afa1580156108fe573d6000803e3d6000fd5b505050506040513d601f19601f8201168201806040525081019061092291906119f8565b61092e846103e56119db565b61093891906119db565b6109429190611a3a565b905061094d816119bf565b60025490945091925082916103e890610971906001600160a01b03166103ed6119db565b61097b9190611a3a565b600280546001600160a01b0319166001600160a01b039290921691821790556109a39061173a565b6002805462ffffff92909216600160a01b0262ffffff60a01b199092169190911790555b6000841215610a7a576001600160a01b037f00000000000000000000000000000000000000000000000000000000000000001663a9059cbb8b610a09876119bf565b6040516001600160e01b031960e085901b1681526001600160a01b03909216600483015260248201526044016020604051808303816000875af1158015610a54573d6000803e3d6000fd5b505050506040513d601f19601f82011682018060405250810190610a789190611a4e565b505b6000831215610b2d576001600160a01b037f00000000000000000000000000000000000000000000000000000000000000001663a9059cbb8b610abc866119bf565b6040516001600160e01b031960e085901b1681526001600160a01b03909216600483015260248201526044016020604051808303816000875af1158015610b07573d6000803e3d6000fd5b505050506040513d601f19601f82011682018060405250810190610b2b9190611a4e565b505b6001546001600160a01b031615610bab5760015460405163fa461e3360e01b81526001600160a01b039091169063fa461e3390610b7490879087908b908b90600401611a94565b600060405180830381600087803b158015610b8e57600080fd5b505af1158015610ba2573d6000803e3d6000fd5b50505050610c07565b60405163fa461e3360e01b8152339063fa461e3390610bd490879087908b908b90600401611a94565b600060405180830381600087803b158015610bee57600080fd5b505af1158015610c02573d6000803e3d6000fd5b505050505b6002805460065460408051888152602081018890526001600160a01b03808516828401526001600160801b039093166060820152600160a01b90930490930b60808301529151918c169133917fc42079f94a6350d7e6235f29174924f928cc2ac818eb64fed8004e115fbcca67919081900360a00190a35050610c8a6001600055565b6002805460ff60f01b1916600160f01b1790559097909650945050505050565b6040516370a0823160e01b81523060048201526000907f00000000000000000000000000000000000000000000000000000000000000006001600160a01b0316906370a08231906024015b602060405180830381865afa158015610d12573d6000803e3d6000fd5b505050506040513d601f19601f82011682018060405250810190610d3691906119f8565b905090565b6002546000908190600160f01b900460ff16610d695760405162461bcd60e51b81526004016105a09061198c565b6002805460ff60f01b19169055610d7e611710565b6000856001600160801b031611610dc85760405162461bcd60e51b815260206004820152600e60248201526d125b9d985b1a5908185b5bdd5b9d60921b60448201526064016105a0565b8560020b8760020b12610e125760405162461bcd60e51b8152602060048201526012602482015271496e76616c6964207469636b2072616e676560701b60448201526064016105a0565b610e3c7f000000000000000000000000000000000000000000000000000000000000000088611abe565b60020b15610e815760405162461bcd60e51b8152602060048201526012602482015271496e76616c6964206c6f776572207469636b60701b60448201526064016105a0565b610eab7f000000000000000000000000000000000000000000000000000000000000000087611abe565b60020b15610ef05760405162461bcd60e51b8152602060048201526012602482015271496e76616c6964207570706572207469636b60701b60448201526064016105a0565b610f0460646001600160801b038716611a3a565b9150610f1a60646001600160801b038716611a3a565b6040516bffffffffffffffffffffffff1960608b901b16602082015260e889811b603483015288901b6037820152909150600090603a0160408051601f198184030181529181528151602092830120600081815260089093529082208054919350918891839190610f959084906001600160801b0316611ae0565b92506101000a8154816001600160801b0302191690836001600160801b03160217905550600260000160149054906101000a900460020b60020b8960020b13158015610ff057506002805489820b600160a01b90910490910b125b1561103857600680548891906000906110139084906001600160801b0316611ae0565b92506101000a8154816001600160801b0302191690836001600160801b031602179055505b6001546001600160a01b0316156110b65760015460405163d348799760e01b81526001600160a01b039091169063d34879979061107f90879087908b908b90600401611a94565b600060405180830381600087803b15801561109957600080fd5b505af11580156110ad573d6000803e3d6000fd5b50505050611112565b60405163d348799760e01b8152339063d3487997906110df90879087908b908b90600401611a94565b600060405180830381600087803b1580156110f957600080fd5b505af115801561110d573d6000803e3d6000fd5b505050505b604080513381526001600160801b038916602082015290810185905260608101849052600289810b91908b900b906001600160a01b038d16907f7a53080ba414158be7ec69b987b5fb7d07dee101fe85488f0853ae16239d0bde9060800160405180910390a45050610c8a6001600055565b6002546000908190600160f01b900460ff166111b25760405162461bcd60e51b81526004016105a09061198c565b6002805460ff60f01b191690556111c7611710565b6000836001600160801b0316116112115760405162461bcd60e51b815260206004820152600e60248201526d125b9d985b1a5908185b5bdd5b9d60921b60448201526064016105a0565b6040516bffffffffffffffffffffffff193360601b16602082015260e886811b603483015285901b6037820152600090603a0160408051601f1981840301815291815281516020928301206000818152600890935291208054919250906001600160801b03808716911610156112c25760405162461bcd60e51b8152602060048201526016602482015275496e73756666696369656e74206c697175696469747960501b60448201526064016105a0565b6112d660646001600160801b038716611a3a565b93506112ec60646001600160801b038716611a3a565b81549093508590829060009061130c9084906001600160801b0316611aff565b92506101000a8154816001600160801b0302191690836001600160801b03160217905550838160030160008282829054906101000a90046001600160801b03166113569190611ae0565b92506101000a8154816001600160801b0302191690836001600160801b03160217905550828160030160108282829054906101000a90046001600160801b03166113a09190611ae0565b92506101000a8154816001600160801b0302191690836001600160801b03160217905550600260000160149054906101000a900460020b60020b8760020b131580156113fb57506002805487820b600160a01b90910490910b125b15611443576006805486919060009061141e9084906001600160801b0316611aff565b92506101000a8154816001600160801b0302191690836001600160801b031602179055505b83156114dc5760405163a9059cbb60e01b8152336004820152602481018590527f00000000000000000000000000000000000000000000000000000000000000006001600160a01b03169063a9059cbb906044016020604051808303816000875af11580156114b6573d6000803e3d6000fd5b505050506040513d601f19601f820116820180604052508101906114da9190611a4e565b505b82156115755760405163a9059cbb60e01b8152336004820152602481018490527f00000000000000000000000000000000000000000000000000000000000000006001600160a01b03169063a9059cbb906044016020604051808303816000875af115801561154f573d6000803e3d6000fd5b505050506040513d601f19601f820116820180604052508101906115739190611a4e565b505b604080516001600160801b038716815260208101869052908101849052600287810b919089900b9033907f0c396cd989a39f4459b5fa1aed6a9a8dcdbc45908acfd67e028cd568da98982c9060600160405180910390a450506115d86001600055565b6002805460ff60f01b1916600160f01b1790559094909350915050565b6040516370a0823160e01b81523060048201526000907f00000000000000000000000000000000000000000000000000000000000000006001600160a01b0316906370a0823190602401610cf5565b6002546001600160a01b0316156116825760405162461bcd60e51b8152602060048201526002602482015261414960f01b60448201526064016105a0565b600280546001600160a01b0319166001600160a01b0383161790556116a68161173a565b6002805462ffffff60a01b1916600160a01b62ffffff93909316830217808255604080516001600160a01b03861681529390910490910b60208301527f98636036cb66a9c19a37435efc1e90142190214e8abeb821bdba3f2990dd4c95910160405180910390a150565b60026000540361173357604051633ee5aeb560e01b815260040160405180910390fd5b6002600055565b6000600160601b826001600160a01b0316101561175b57506103e719919050565b600160601b826001600160a01b0316111561177957506103e8919050565b506000919050565b919050565b6001600160a01b038116811461179b57600080fd5b50565b801515811461179b57600080fd5b60008083601f8401126117be57600080fd5b50813567ffffffffffffffff8111156117d657600080fd5b6020830191508360208285010111156117ee57600080fd5b9250929050565b60008060008060008060a0878903121561180e57600080fd5b863561181981611786565b955060208701356118298161179e565b945060408701359350606087013561184081611786565b9250608087013567ffffffffffffffff81111561185c57600080fd5b61186889828a016117ac565b979a9699509497509295939492505050565b60006020828403121561188c57600080fd5b5035919050565b8035600281900b811461178157600080fd5b80356001600160801b038116811461178157600080fd5b60008060008060008060a087890312156118d557600080fd5b86356118e081611786565b95506118ee60208801611893565b94506118fc60408801611893565b9350611840606088016118a5565b60006020828403121561191c57600080fd5b813561192781611786565b9392505050565b60008060006060848603121561194357600080fd5b61194c84611893565b925061195a60208501611893565b9150611968604085016118a5565b90509250925092565b60006020828403121561198357600080fd5b61192782611893565b6020808252600390820152624c4f4b60e81b604082015260600190565b634e487b7160e01b600052601160045260246000fd5b6000600160ff1b82016119d4576119d46119a9565b5060000390565b80820281158282048414176119f2576119f26119a9565b92915050565b600060208284031215611a0a57600080fd5b5051919050565b808201808211156119f2576119f26119a9565b634e487b7160e01b600052601260045260246000fd5b600082611a4957611a49611a24565b500490565b600060208284031215611a6057600080fd5b81516119278161179e565b81835281816020850137506000828201602090810191909152601f909101601f19169091010190565b848152836020820152606060408201526000611ab4606083018486611a6b565b9695505050505050565b60008260020b80611ad157611ad1611a24565b808360020b0791505092915050565b6001600160801b0381811683821601908111156119f2576119f26119a9565b6001600160801b0382811682821603908111156119f2576119f26119a956fea2646970667358221220020c484978387f8cf2ca1a4de1a5510d4f8a9fd63047560eff8d3e78870d981b64736f6c634300081c0033",
+  "deployedBytecode": "0x608060405234801561001057600080fd5b50600436106101425760003560e01c80638daa63ac116100b8578063d0c93a7c1161007c578063d0c93a7c14610450578063d21220a71461048a578063ddca3f43146104b1578063f3058399146104ec578063f30dba93146104f5578063f637731d1461055f57600080fd5b80638daa63ac146103c9578063a34123a7146103fb578063bd7e2aa41461040e578063c45a015514610421578063c45c4f581461044857600080fd5b80633850c7bd1161010a5780633850c7bd146102595780633c8a7d8d146102ff578063461413191461031257806347d792c51461031b578063514ea4bf1461032e5780636a2a507b146103af57600080fd5b80630dfe168114610147578063128acb081461018b5780631a686502146101b35780631c69ad00146101de578063252c09d7146101f4575b600080fd5b61016e7f000000000000000000000000000000000000000000000000000000000000000081565b6040516001600160a01b0390911681526020015b60405180910390f35b61019e6101993660046117f5565b610572565b60408051928352602083019190915201610182565b6006546101c6906001600160801b031681565b6040516001600160801b039091168152602001610182565b6101e6610caa565b604051908152602001610182565b61023261020236600461187a565b60096020526000908152604090205463ffffffff811690640100000000810460060b90600160581b900460ff1683565b6040805163ffffffff909416845260069290920b6020840152151590820152606001610182565b600280546102ae916001600160a01b03821691600160a01b810490910b9061ffff600160b81b8204811691600160c81b8104821691600160d81b8204169060ff600160e81b8204811691600160f01b90041687565b604080516001600160a01b03909816885260029690960b602088015261ffff94851695870195909552918316606086015291909116608084015260ff1660a0830152151560c082015260e001610182565b61019e61030d3660046118bc565b610d3b565b6101e660045481565b6005546101c6906001600160801b031681565b61037961033c36600461187a565b60086020526000908152604090208054600182015460028301546003909301546001600160801b0392831693919281811691600160801b90041685565b604080516001600160801b039687168152602081019590955284019290925283166060830152909116608082015260a001610182565b6005546101c690600160801b90046001600160801b031681565b6103f96103d736600461190a565b600180546001600160a01b0319166001600160a01b0392909216919091179055565b005b61019e61040936600461192e565b611184565b60015461016e906001600160a01b031681565b61016e7f000000000000000000000000000000000000000000000000000000000000000081565b6101e66115f5565b6104777f000000000000000000000000000000000000000000000000000000000000000081565b60405160029190910b8152602001610182565b61016e7f000000000000000000000000000000000000000000000000000000000000000081565b6104d87f000000000000000000000000000000000000000000000000000000000000000081565b60405162ffffff9091168152602001610182565b6101e660035481565b610535610503366004611971565b600760205260009081526040902080546001909101546001600160801b03821691600160801b9004600f0b9060ff1683565b604080516001600160801b039094168452600f9290920b6020840152151590820152606001610182565b6103f961056d36600461190a565b611644565b6002546000908190600160f01b900460ff166105a95760405162461bcd60e51b81526004016105a09061198c565b60405180910390fd5b6002805460ff60f01b191690556105be611710565b856000036105f35760405162461bcd60e51b8152602060048201526002602482015261415360f01b60448201526064016105a0565b600080871361060a57610605876119bf565b61060c565b865b9050600088156107f057610622826103e56119db565b6040516370a0823160e01b81523060048201527f00000000000000000000000000000000000000000000000000000000000000006001600160a01b0316906370a0823190602401602060405180830381865afa158015610686573d6000803e3d6000fd5b505050506040513d601f19601f820116820180604052508101906106aa91906119f8565b6106b6906103e86119db565b6106c09190611a11565b6040516370a0823160e01b81523060048201527f00000000000000000000000000000000000000000000000000000000000000006001600160a01b0316906370a0823190602401602060405180830381865afa158015610724573d6000803e3d6000fd5b505050506040513d601f19601f8201168201806040525081019061074891906119f8565b610754846103e56119db565b61075e91906119db565b6107689190611a3a565b905081935080610777906119bf565b6002549093506103e890610796906001600160a01b03166103e36119db565b6107a09190611a3a565b600280546001600160a01b0319166001600160a01b039290921691821790556107c89061173a565b6002805462ffffff92909216600160a01b0262ffffff60a01b199092169190911790556109c7565b6107fc826103e56119db565b6040516370a0823160e01b81523060048201527f00000000000000000000000000000000000000000000000000000000000000006001600160a01b0316906370a0823190602401602060405180830381865afa158015610860573d6000803e3d6000fd5b505050506040513d601f19601f8201168201806040525081019061088491906119f8565b610890906103e86119db565b61089a9190611a11565b6040516370a0823160e01b81523060048201527f00000000000000000000000000000000000000000000000000000000000000006001600160a01b0316906370a0823190602401602060405180830381865afa1580156108fe573d6000803e3d6000fd5b505050506040513d601f19601f8201168201806040525081019061092291906119f8565b61092e846103e56119db565b61093891906119db565b6109429190611a3a565b905061094d816119bf565b60025490945091925082916103e890610971906001600160a01b03166103ed6119db565b61097b9190611a3a565b600280546001600160a01b0319166001600160a01b039290921691821790556109a39061173a565b6002805462ffffff92909216600160a01b0262ffffff60a01b199092169190911790555b6000841215610a7a576001600160a01b037f00000000000000000000000000000000000000000000000000000000000000001663a9059cbb8b610a09876119bf565b6040516001600160e01b031960e085901b1681526001600160a01b03909216600483015260248201526044016020604051808303816000875af1158015610a54573d6000803e3d6000fd5b505050506040513d601f19601f82011682018060405250810190610a789190611a4e565b505b6000831215610b2d576001600160a01b037f00000000000000000000000000000000000000000000000000000000000000001663a9059cbb8b610abc866119bf565b6040516001600160e01b031960e085901b1681526001600160a01b03909216600483015260248201526044016020604051808303816000875af1158015610b07573d6000803e3d6000fd5b505050506040513d601f19601f82011682018060405250810190610b2b9190611a4e565b505b6001546001600160a01b031615610bab5760015460405163fa461e3360e01b81526001600160a01b039091169063fa461e3390610b7490879087908b908b90600401611a94565b600060405180830381600087803b158015610b8e57600080fd5b505af1158015610ba2573d6000803e3d6000fd5b50505050610c07565b60405163fa461e3360e01b8152339063fa461e3390610bd490879087908b908b90600401611a94565b600060405180830381600087803b158015610bee57600080fd5b505af1158015610c02573d6000803e3d6000fd5b505050505b6002805460065460408051888152602081018890526001600160a01b03808516828401526001600160801b039093166060820152600160a01b90930490930b60808301529151918c169133917fc42079f94a6350d7e6235f29174924f928cc2ac818eb64fed8004e115fbcca67919081900360a00190a35050610c8a6001600055565b6002805460ff60f01b1916600160f01b1790559097909650945050505050565b6040516370a0823160e01b81523060048201526000907f00000000000000000000000000000000000000000000000000000000000000006001600160a01b0316906370a08231906024015b602060405180830381865afa158015610d12573d6000803e3d6000fd5b505050506040513d601f19601f82011682018060405250810190610d3691906119f8565b905090565b6002546000908190600160f01b900460ff16610d695760405162461bcd60e51b81526004016105a09061198c565b6002805460ff60f01b19169055610d7e611710565b6000856001600160801b031611610dc85760405162461bcd60e51b815260206004820152600e60248201526d125b9d985b1a5908185b5bdd5b9d60921b60448201526064016105a0565b8560020b8760020b12610e125760405162461bcd60e51b8152602060048201526012602482015271496e76616c6964207469636b2072616e676560701b60448201526064016105a0565b610e3c7f000000000000000000000000000000000000000000000000000000000000000088611abe565b60020b15610e815760405162461bcd60e51b8152602060048201526012602482015271496e76616c6964206c6f776572207469636b60701b60448201526064016105a0565b610eab7f000000000000000000000000000000000000000000000000000000000000000087611abe565b60020b15610ef05760405162461bcd60e51b8152602060048201526012602482015271496e76616c6964207570706572207469636b60701b60448201526064016105a0565b610f0460646001600160801b038716611a3a565b9150610f1a60646001600160801b038716611a3a565b6040516bffffffffffffffffffffffff1960608b901b16602082015260e889811b603483015288901b6037820152909150600090603a0160408051601f198184030181529181528151602092830120600081815260089093529082208054919350918891839190610f959084906001600160801b0316611ae0565b92506101000a8154816001600160801b0302191690836001600160801b03160217905550600260000160149054906101000a900460020b60020b8960020b13158015610ff057506002805489820b600160a01b90910490910b125b1561103857600680548891906000906110139084906001600160801b0316611ae0565b92506101000a8154816001600160801b0302191690836001600160801b031602179055505b6001546001600160a01b0316156110b65760015460405163d348799760e01b81526001600160a01b039091169063d34879979061107f90879087908b908b90600401611a94565b600060405180830381600087803b15801561109957600080fd5b505af11580156110ad573d6000803e3d6000fd5b50505050611112565b60405163d348799760e01b8152339063d3487997906110df90879087908b908b90600401611a94565b600060405180830381600087803b1580156110f957600080fd5b505af115801561110d573d6000803e3d6000fd5b505050505b604080513381526001600160801b038916602082015290810185905260608101849052600289810b91908b900b906001600160a01b038d16907f7a53080ba414158be7ec69b987b5fb7d07dee101fe85488f0853ae16239d0bde9060800160405180910390a45050610c8a6001600055565b6002546000908190600160f01b900460ff166111b25760405162461bcd60e51b81526004016105a09061198c565b6002805460ff60f01b191690556111c7611710565b6000836001600160801b0316116112115760405162461bcd60e51b815260206004820152600e60248201526d125b9d985b1a5908185b5bdd5b9d60921b60448201526064016105a0565b6040516bffffffffffffffffffffffff193360601b16602082015260e886811b603483015285901b6037820152600090603a0160408051601f1981840301815291815281516020928301206000818152600890935291208054919250906001600160801b03808716911610156112c25760405162461bcd60e51b8152602060048201526016602482015275496e73756666696369656e74206c697175696469747960501b60448201526064016105a0565b6112d660646001600160801b038716611a3a565b93506112ec60646001600160801b038716611a3a565b81549093508590829060009061130c9084906001600160801b0316611aff565b92506101000a8154816001600160801b0302191690836001600160801b03160217905550838160030160008282829054906101000a90046001600160801b03166113569190611ae0565b92506101000a8154816001600160801b0302191690836001600160801b03160217905550828160030160108282829054906101000a90046001600160801b03166113a09190611ae0565b92506101000a8154816001600160801b0302191690836001600160801b03160217905550600260000160149054906101000a900460020b60020b8760020b131580156113fb57506002805487820b600160a01b90910490910b125b15611443576006805486919060009061141e9084906001600160801b0316611aff565b92506101000a8154816001600160801b0302191690836001600160801b031602179055505b83156114dc5760405163a9059cbb60e01b8152336004820152602481018590527f00000000000000000000000000000000000000000000000000000000000000006001600160a01b03169063a9059cbb906044016020604051808303816000875af11580156114b6573d6000803e3d6000fd5b505050506040513d601f19601f820116820180604052508101906114da9190611a4e565b505b82156115755760405163a9059cbb60e01b8152336004820152602481018490527f00000000000000000000000000000000000000000000000000000000000000006001600160a01b03169063a9059cbb906044016020604051808303816000875af115801561154f573d6000803e3d6000fd5b505050506040513d601f19601f820116820180604052508101906115739190611a4e565b505b604080516001600160801b038716815260208101869052908101849052600287810b919089900b9033907f0c396cd989a39f4459b5fa1aed6a9a8dcdbc45908acfd67e028cd568da98982c9060600160405180910390a450506115d86001600055565b6002805460ff60f01b1916600160f01b1790559094909350915050565b6040516370a0823160e01b81523060048201526000907f00000000000000000000000000000000000000000000000000000000000000006001600160a01b0316906370a0823190602401610cf5565b6002546001600160a01b0316156116825760405162461bcd60e51b8152602060048201526002602482015261414960f01b60448201526064016105a0565b600280546001600160a01b0319166001600160a01b0383161790556116a68161173a565b6002805462ffffff60a01b1916600160a01b62ffffff93909316830217808255604080516001600160a01b03861681529390910490910b60208301527f98636036cb66a9c19a37435efc1e90142190214e8abeb821bdba3f2990dd4c95910160405180910390a150565b60026000540361173357604051633ee5aeb560e01b815260040160405180910390fd5b6002600055565b6000600160601b826001600160a01b0316101561175b57506103e719919050565b600160601b826001600160a01b0316111561177957506103e8919050565b506000919050565b919050565b6001600160a01b038116811461179b57600080fd5b50565b801515811461179b57600080fd5b60008083601f8401126117be57600080fd5b50813567ffffffffffffffff8111156117d657600080fd5b6020830191508360208285010111156117ee57600080fd5b9250929050565b60008060008060008060a0878903121561180e57600080fd5b863561181981611786565b955060208701356118298161179e565b945060408701359350606087013561184081611786565b9250608087013567ffffffffffffffff81111561185c57600080fd5b61186889828a016117ac565b979a9699509497509295939492505050565b60006020828403121561188c57600080fd5b5035919050565b8035600281900b811461178157600080fd5b80356001600160801b038116811461178157600080fd5b60008060008060008060a087890312156118d557600080fd5b86356118e081611786565b95506118ee60208801611893565b94506118fc60408801611893565b9350611840606088016118a5565b60006020828403121561191c57600080fd5b813561192781611786565b9392505050565b60008060006060848603121561194357600080fd5b61194c84611893565b925061195a60208501611893565b9150611968604085016118a5565b90509250925092565b60006020828403121561198357600080fd5b61192782611893565b6020808252600390820152624c4f4b60e81b604082015260600190565b634e487b7160e01b600052601160045260246000fd5b6000600160ff1b82016119d4576119d46119a9565b5060000390565b80820281158282048414176119f2576119f26119a9565b92915050565b600060208284031215611a0a57600080fd5b5051919050565b808201808211156119f2576119f26119a9565b634e487b7160e01b600052601260045260246000fd5b600082611a4957611a49611a24565b500490565b600060208284031215611a6057600080fd5b81516119278161179e565b81835281816020850137506000828201602090810191909152601f909101601f19169091010190565b848152836020820152606060408201526000611ab4606083018486611a6b565b9695505050505050565b60008260020b80611ad157611ad1611a24565b808360020b0791505092915050565b6001600160801b0381811683821601908111156119f2576119f26119a9565b6001600160801b0382811682821603908111156119f2576119f26119a956fea2646970667358221220020c484978387f8cf2ca1a4de1a5510d4f8a9fd63047560eff8d3e78870d981b64736f6c634300081c0033",
+  "devdoc": {
+    "details": "这是一个简化的Uniswap V3池合约实现，用于测试和学习目�? 包含了V3的核心概念但简化了复杂的数学计�?",
+    "errors": {
+      "ReentrancyGuardReentrantCall()": [
+        {
+          "details": "Unauthorized reentrant call."
+        }
+      ]
+    },
+    "kind": "dev",
+    "methods": {
+      "balance0()": {
+        "details": "获取代币0余额"
+      },
+      "balance1()": {
+        "details": "获取代币1余额"
+      },
+      "burn(int24,int24,uint128)": {
+        "details": "移除流动�?"
+      },
+      "constructor": {
+        "details": "构造函�?"
+      },
+      "initialize(uint160)": {
+        "details": "初始化池�?"
+      },
+      "mint(address,int24,int24,uint128,bytes)": {
+        "details": "添加流动�?"
+      },
+      "setCallback(address)": {
+        "details": "设置回调合约地址",
+        "params": {
+          "_callbackContract": "回调合约地址"
+        }
+      },
+      "swap(address,bool,int256,uint160,bytes)": {
+        "details": "执行代币交换"
+      }
+    },
+    "title": "UniswapV3Pool (简化测试版)",
+    "version": 1
+  },
+  "userdoc": {
+    "kind": "user",
+    "methods": {},
+    "version": 1
+  },
+  "storageLayout": {
+    "storage": [
+      {
+        "astId": 796,
+        "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+        "label": "_status",
+        "offset": 0,
+        "slot": "0",
+        "type": "t_uint256"
+      },
+      {
+        "astId": 3341,
+        "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+        "label": "callbackContract",
+        "offset": 0,
+        "slot": "1",
+        "type": "t_address"
+      },
+      {
+        "astId": 3359,
+        "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+        "label": "slot0",
+        "offset": 0,
+        "slot": "2",
+        "type": "t_struct(Slot0)3356_storage"
+      },
+      {
+        "astId": 3361,
+        "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+        "label": "feeGrowthGlobal0X128",
+        "offset": 0,
+        "slot": "3",
+        "type": "t_uint256"
+      },
+      {
+        "astId": 3363,
+        "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+        "label": "feeGrowthGlobal1X128",
+        "offset": 0,
+        "slot": "4",
+        "type": "t_uint256"
+      },
+      {
+        "astId": 3365,
+        "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+        "label": "protocolFees0",
+        "offset": 0,
+        "slot": "5",
+        "type": "t_uint128"
+      },
+      {
+        "astId": 3367,
+        "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+        "label": "protocolFees1",
+        "offset": 16,
+        "slot": "5",
+        "type": "t_uint128"
+      },
+      {
+        "astId": 3369,
+        "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+        "label": "liquidity",
+        "offset": 0,
+        "slot": "6",
+        "type": "t_uint128"
+      },
+      {
+        "astId": 3374,
+        "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+        "label": "ticks",
+        "offset": 0,
+        "slot": "7",
+        "type": "t_mapping(t_int24,t_struct(TickInfo)3391_storage)"
+      },
+      {
+        "astId": 3379,
+        "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+        "label": "positions",
+        "offset": 0,
+        "slot": "8",
+        "type": "t_mapping(t_bytes32,t_struct(PositionInfo)3402_storage)"
+      },
+      {
+        "astId": 3384,
+        "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+        "label": "observations",
+        "offset": 0,
+        "slot": "9",
+        "type": "t_mapping(t_uint256,t_struct(Observation)3409_storage)"
+      }
+    ],
+    "types": {
+      "t_address": {
+        "encoding": "inplace",
+        "label": "address",
+        "numberOfBytes": "20"
+      },
+      "t_bool": {
+        "encoding": "inplace",
+        "label": "bool",
+        "numberOfBytes": "1"
+      },
+      "t_bytes32": {
+        "encoding": "inplace",
+        "label": "bytes32",
+        "numberOfBytes": "32"
+      },
+      "t_int128": {
+        "encoding": "inplace",
+        "label": "int128",
+        "numberOfBytes": "16"
+      },
+      "t_int24": {
+        "encoding": "inplace",
+        "label": "int24",
+        "numberOfBytes": "3"
+      },
+      "t_int56": {
+        "encoding": "inplace",
+        "label": "int56",
+        "numberOfBytes": "7"
+      },
+      "t_mapping(t_bytes32,t_struct(PositionInfo)3402_storage)": {
+        "encoding": "mapping",
+        "key": "t_bytes32",
+        "label": "mapping(bytes32 => struct UniswapV3Pool.PositionInfo)",
+        "numberOfBytes": "32",
+        "value": "t_struct(PositionInfo)3402_storage"
+      },
+      "t_mapping(t_int24,t_struct(TickInfo)3391_storage)": {
+        "encoding": "mapping",
+        "key": "t_int24",
+        "label": "mapping(int24 => struct UniswapV3Pool.TickInfo)",
+        "numberOfBytes": "32",
+        "value": "t_struct(TickInfo)3391_storage"
+      },
+      "t_mapping(t_uint256,t_struct(Observation)3409_storage)": {
+        "encoding": "mapping",
+        "key": "t_uint256",
+        "label": "mapping(uint256 => struct UniswapV3Pool.Observation)",
+        "numberOfBytes": "32",
+        "value": "t_struct(Observation)3409_storage"
+      },
+      "t_struct(Observation)3409_storage": {
+        "encoding": "inplace",
+        "label": "struct UniswapV3Pool.Observation",
+        "members": [
+          {
+            "astId": 3404,
+            "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+            "label": "blockTimestamp",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint32"
+          },
+          {
+            "astId": 3406,
+            "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+            "label": "tickCumulative",
+            "offset": 4,
+            "slot": "0",
+            "type": "t_int56"
+          },
+          {
+            "astId": 3408,
+            "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+            "label": "initialized",
+            "offset": 11,
+            "slot": "0",
+            "type": "t_bool"
+          }
+        ],
+        "numberOfBytes": "32"
+      },
+      "t_struct(PositionInfo)3402_storage": {
+        "encoding": "inplace",
+        "label": "struct UniswapV3Pool.PositionInfo",
+        "members": [
+          {
+            "astId": 3393,
+            "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+            "label": "liquidity",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint128"
+          },
+          {
+            "astId": 3395,
+            "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+            "label": "feeGrowthInside0LastX128",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_uint256"
+          },
+          {
+            "astId": 3397,
+            "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+            "label": "feeGrowthInside1LastX128",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_uint256"
+          },
+          {
+            "astId": 3399,
+            "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+            "label": "tokensOwed0",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_uint128"
+          },
+          {
+            "astId": 3401,
+            "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+            "label": "tokensOwed1",
+            "offset": 16,
+            "slot": "3",
+            "type": "t_uint128"
+          }
+        ],
+        "numberOfBytes": "128"
+      },
+      "t_struct(Slot0)3356_storage": {
+        "encoding": "inplace",
+        "label": "struct UniswapV3Pool.Slot0",
+        "members": [
+          {
+            "astId": 3343,
+            "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+            "label": "sqrtPriceX96",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint160"
+          },
+          {
+            "astId": 3345,
+            "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+            "label": "tick",
+            "offset": 20,
+            "slot": "0",
+            "type": "t_int24"
+          },
+          {
+            "astId": 3347,
+            "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+            "label": "observationIndex",
+            "offset": 23,
+            "slot": "0",
+            "type": "t_uint16"
+          },
+          {
+            "astId": 3349,
+            "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+            "label": "observationCardinality",
+            "offset": 25,
+            "slot": "0",
+            "type": "t_uint16"
+          },
+          {
+            "astId": 3351,
+            "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+            "label": "observationCardinalityNext",
+            "offset": 27,
+            "slot": "0",
+            "type": "t_uint16"
+          },
+          {
+            "astId": 3353,
+            "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+            "label": "feeProtocol",
+            "offset": 29,
+            "slot": "0",
+            "type": "t_uint8"
+          },
+          {
+            "astId": 3355,
+            "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+            "label": "unlocked",
+            "offset": 30,
+            "slot": "0",
+            "type": "t_bool"
+          }
+        ],
+        "numberOfBytes": "32"
+      },
+      "t_struct(TickInfo)3391_storage": {
+        "encoding": "inplace",
+        "label": "struct UniswapV3Pool.TickInfo",
+        "members": [
+          {
+            "astId": 3386,
+            "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+            "label": "liquidityGross",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint128"
+          },
+          {
+            "astId": 3388,
+            "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+            "label": "liquidityNet",
+            "offset": 16,
+            "slot": "0",
+            "type": "t_int128"
+          },
+          {
+            "astId": 3390,
+            "contract": "contracts/UniswapV3Pool.sol:UniswapV3Pool",
+            "label": "initialized",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_bool"
+          }
+        ],
+        "numberOfBytes": "64"
+      },
+      "t_uint128": {
+        "encoding": "inplace",
+        "label": "uint128",
+        "numberOfBytes": "16"
+      },
+      "t_uint16": {
+        "encoding": "inplace",
+        "label": "uint16",
+        "numberOfBytes": "2"
+      },
+      "t_uint160": {
+        "encoding": "inplace",
+        "label": "uint160",
+        "numberOfBytes": "20"
+      },
+      "t_uint256": {
+        "encoding": "inplace",
+        "label": "uint256",
+        "numberOfBytes": "32"
+      },
+      "t_uint32": {
+        "encoding": "inplace",
+        "label": "uint32",
+        "numberOfBytes": "4"
+      },
+      "t_uint8": {
+        "encoding": "inplace",
+        "label": "uint8",
+        "numberOfBytes": "1"
+      }
+    }
+  }
+}

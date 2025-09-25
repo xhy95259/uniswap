@@ -1,0 +1,158 @@
+{
+  "address": "0xa513E6E4b8f2a923D98304ec87F64353C4D5C853",
+  "abi": [
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "token",
+          "type": "address"
+        }
+      ],
+      "name": "getBalance",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "token",
+          "type": "address"
+        },
+        {
+          "internalType": "uint256",
+          "name": "amount",
+          "type": "uint256"
+        }
+      ],
+      "name": "receiveTokens",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "amount0Owed",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "amount1Owed",
+          "type": "uint256"
+        },
+        {
+          "internalType": "bytes",
+          "name": "data",
+          "type": "bytes"
+        }
+      ],
+      "name": "uniswapV3MintCallback",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "int256",
+          "name": "amount0Delta",
+          "type": "int256"
+        },
+        {
+          "internalType": "int256",
+          "name": "amount1Delta",
+          "type": "int256"
+        },
+        {
+          "internalType": "bytes",
+          "name": "data",
+          "type": "bytes"
+        }
+      ],
+      "name": "uniswapV3SwapCallback",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "transactionHash": "0x7171a7cb4253312e2a795f61eb85aebad8decf14d2342cd944f9b3eb4c50823c",
+  "receipt": {
+    "to": null,
+    "from": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "contractAddress": "0xa513E6E4b8f2a923D98304ec87F64353C4D5C853",
+    "transactionIndex": 0,
+    "gasUsed": "446639",
+    "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "blockHash": "0x0d3dd72d1db9d28f25d91462bf6d9785cecd373c31306244016df83e57b4096b",
+    "transactionHash": "0x7171a7cb4253312e2a795f61eb85aebad8decf14d2342cd944f9b3eb4c50823c",
+    "logs": [],
+    "blockNumber": 8,
+    "cumulativeGasUsed": "446639",
+    "status": 1,
+    "byzantium": true
+  },
+  "args": [],
+  "numDeployments": 1,
+  "solcInputHash": "708681966e2f30a4adf1370c0d9c4972",
+  "metadata": "{\"compiler\":{\"version\":\"0.8.28+commit.7893614a\"},\"language\":\"Solidity\",\"output\":{\"abi\":[{\"inputs\":[{\"internalType\":\"address\",\"name\":\"token\",\"type\":\"address\"}],\"name\":\"getBalance\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"token\",\"type\":\"address\"},{\"internalType\":\"uint256\",\"name\":\"amount\",\"type\":\"uint256\"}],\"name\":\"receiveTokens\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"amount0Owed\",\"type\":\"uint256\"},{\"internalType\":\"uint256\",\"name\":\"amount1Owed\",\"type\":\"uint256\"},{\"internalType\":\"bytes\",\"name\":\"data\",\"type\":\"bytes\"}],\"name\":\"uniswapV3MintCallback\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"int256\",\"name\":\"amount0Delta\",\"type\":\"int256\"},{\"internalType\":\"int256\",\"name\":\"amount1Delta\",\"type\":\"int256\"},{\"internalType\":\"bytes\",\"name\":\"data\",\"type\":\"bytes\"}],\"name\":\"uniswapV3SwapCallback\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"}],\"devdoc\":{\"details\":\"Uniswap V3 \\u94f8\\u9020\\u56de\\u8c03\\u6d4b\\u8bd5\\u5408\\u7ea6\",\"kind\":\"dev\",\"methods\":{\"getBalance(address)\":{\"details\":\"\\u83b7\\u53d6\\u4ee3\\u5e01\\u4f59\\u989d\",\"params\":{\"token\":\"\\u4ee3\\u5e01\\u5730\\u5740\"},\"returns\":{\"_0\":\"\\u4f59\\u989d\"}},\"receiveTokens(address,uint256)\":{\"details\":\"\\u4e3a\\u6d4b\\u8bd5\\u5408\\u7ea6\\u63d0\\u4f9b\\u4ee3\\u5e01\",\"params\":{\"amount\":\"\\u6570\\u91cf\",\"token\":\"\\u4ee3\\u5e01\\u5730\\u5740\"}},\"uniswapV3MintCallback(uint256,uint256,bytes)\":{\"details\":\"Uniswap V3 \\u94f8\\u9020\\u56de\\u8c03\",\"params\":{\"amount0Owed\":\"\\u9700\\u8981\\u652f\\u4ed8\\u7684\\u4ee3\\u5e010\\u6570\\u91cf\",\"amount1Owed\":\"\\u9700\\u8981\\u652f\\u4ed8\\u7684\\u4ee3\\u5e011\\u6570\\u91cf\",\"data\":\"\\u56de\\u8c03\\u6570\\u636e\"}},\"uniswapV3SwapCallback(int256,int256,bytes)\":{\"details\":\"Uniswap V3 \\u4ea4\\u6362\\u56de\\u8c03\",\"params\":{\"amount0Delta\":\"\\u4ee3\\u5e010\\u7684\\u53d8\\u5316\\u91cf\\uff08\\u6b63\\u6570=\\u53d1\\u9001\\u7ed9\\u6c60\\u5b50\\uff0c\\u8d1f\\u6570=\\u4ece\\u6c60\\u5b50\\u63a5\\u6536\\uff09\",\"amount1Delta\":\"\\u4ee3\\u5e011\\u7684\\u53d8\\u5316\\u91cf\",\"data\":\"\\u56de\\u8c03\\u6570\\u636e\"}}},\"version\":1},\"userdoc\":{\"kind\":\"user\",\"methods\":{},\"version\":1}},\"settings\":{\"compilationTarget\":{\"contracts/TestCallbacks.sol\":\"TestV3Callbacks\"},\"evmVersion\":\"paris\",\"libraries\":{},\"metadata\":{\"bytecodeHash\":\"ipfs\",\"useLiteralContent\":true},\"optimizer\":{\"enabled\":true,\"runs\":200},\"remappings\":[]},\"sources\":{\"@openzeppelin/contracts/token/ERC20/IERC20.sol\":{\"content\":\"// SPDX-License-Identifier: MIT\\n// OpenZeppelin Contracts (last updated v5.4.0) (token/ERC20/IERC20.sol)\\n\\npragma solidity >=0.4.16;\\n\\n/**\\n * @dev Interface of the ERC-20 standard as defined in the ERC.\\n */\\ninterface IERC20 {\\n    /**\\n     * @dev Emitted when `value` tokens are moved from one account (`from`) to\\n     * another (`to`).\\n     *\\n     * Note that `value` may be zero.\\n     */\\n    event Transfer(address indexed from, address indexed to, uint256 value);\\n\\n    /**\\n     * @dev Emitted when the allowance of a `spender` for an `owner` is set by\\n     * a call to {approve}. `value` is the new allowance.\\n     */\\n    event Approval(address indexed owner, address indexed spender, uint256 value);\\n\\n    /**\\n     * @dev Returns the value of tokens in existence.\\n     */\\n    function totalSupply() external view returns (uint256);\\n\\n    /**\\n     * @dev Returns the value of tokens owned by `account`.\\n     */\\n    function balanceOf(address account) external view returns (uint256);\\n\\n    /**\\n     * @dev Moves a `value` amount of tokens from the caller's account to `to`.\\n     *\\n     * Returns a boolean value indicating whether the operation succeeded.\\n     *\\n     * Emits a {Transfer} event.\\n     */\\n    function transfer(address to, uint256 value) external returns (bool);\\n\\n    /**\\n     * @dev Returns the remaining number of tokens that `spender` will be\\n     * allowed to spend on behalf of `owner` through {transferFrom}. This is\\n     * zero by default.\\n     *\\n     * This value changes when {approve} or {transferFrom} are called.\\n     */\\n    function allowance(address owner, address spender) external view returns (uint256);\\n\\n    /**\\n     * @dev Sets a `value` amount of tokens as the allowance of `spender` over the\\n     * caller's tokens.\\n     *\\n     * Returns a boolean value indicating whether the operation succeeded.\\n     *\\n     * IMPORTANT: Beware that changing an allowance with this method brings the risk\\n     * that someone may use both the old and the new allowance by unfortunate\\n     * transaction ordering. One possible solution to mitigate this race\\n     * condition is to first reduce the spender's allowance to 0 and set the\\n     * desired value afterwards:\\n     * https://github.com/ethereum/EIPs/issues/20#issuecomment-263524729\\n     *\\n     * Emits an {Approval} event.\\n     */\\n    function approve(address spender, uint256 value) external returns (bool);\\n\\n    /**\\n     * @dev Moves a `value` amount of tokens from `from` to `to` using the\\n     * allowance mechanism. `value` is then deducted from the caller's\\n     * allowance.\\n     *\\n     * Returns a boolean value indicating whether the operation succeeded.\\n     *\\n     * Emits a {Transfer} event.\\n     */\\n    function transferFrom(address from, address to, uint256 value) external returns (bool);\\n}\\n\",\"keccak256\":\"0x74ed01eb66b923d0d0cfe3be84604ac04b76482a55f9dd655e1ef4d367f95bc2\",\"license\":\"MIT\"},\"contracts/TestCallbacks.sol\":{\"content\":\"// SPDX-License-Identifier: MIT\\r\\npragma solidity ^0.8.0;\\r\\n\\r\\nimport \\\"@openzeppelin/contracts/token/ERC20/IERC20.sol\\\";\\r\\n\\r\\n/**\\r\\n * @title TestCallbacks\\r\\n * @dev \\u6d4b\\u8bd5\\u7528\\u7684\\u56de\\u8c03\\u5408\\u7ea6\\uff0c\\u5b9e\\u73b0Uniswap V2\\u548cV3\\u7684\\u56de\\u8c03\\u63a5\\u53e3\\r\\n */\\r\\n\\r\\n/**\\r\\n * @dev Uniswap V2 \\u95ea\\u7535\\u8d37\\u63a5\\u6536\\u5408\\u7ea6\\r\\n */\\r\\ncontract TestFlashLoanReceiver {\\r\\n    /**\\r\\n     * @dev Uniswap V2 \\u56de\\u8c03\\u51fd\\u6570\\r\\n     * @param sender \\u8c03\\u7528\\u8005\\u5730\\u5740\\r\\n     * @param data \\u56de\\u8c03\\u6570\\u636e\\r\\n     */\\r\\n    function uniswapV2Call(\\r\\n        address sender,\\r\\n        uint /* amount0 */,\\r\\n        uint /* amount1 */,\\r\\n        bytes calldata data\\r\\n    ) external {\\r\\n        // \\u89e3\\u7801\\u56de\\u8c03\\u6570\\u636e\\r\\n        (address tokenAddress, uint256 repayAmount) = abi.decode(data, (address, uint256));\\r\\n        \\r\\n        // \\u8fd9\\u91cc\\u53ef\\u4ee5\\u5b9e\\u73b0\\u95ea\\u7535\\u8d37\\u903b\\u8f91\\r\\n        // \\u4e3a\\u4e86\\u6d4b\\u8bd5\\uff0c\\u6211\\u4eec\\u7b80\\u5355\\u5730\\u5c06\\u6240\\u9700\\u4ee3\\u5e01\\u8f6c\\u56de\\u7ed9\\u8c03\\u7528\\u8005\\r\\n        \\r\\n        // \\u83b7\\u53d6\\u4ee3\\u5e01\\u5408\\u7ea6\\r\\n        IERC20 token = IERC20(tokenAddress);\\r\\n        \\r\\n        // \\u786e\\u4fdd\\u6211\\u4eec\\u6709\\u8db3\\u591f\\u7684\\u4ee3\\u5e01\\u6765\\u507f\\u8fd8\\r\\n        require(token.balanceOf(address(this)) >= repayAmount, \\\"Insufficient balance for repayment\\\");\\r\\n        \\r\\n        // \\u507f\\u8fd8\\u95ea\\u7535\\u8d37\\r\\n        token.transfer(sender, repayAmount);\\r\\n    }\\r\\n}\\r\\n\\r\\n/**\\r\\n * @dev Uniswap V3 \\u94f8\\u9020\\u56de\\u8c03\\u6d4b\\u8bd5\\u5408\\u7ea6\\r\\n */\\r\\ncontract TestV3Callbacks {\\r\\n    \\r\\n    /**\\r\\n     * @dev Uniswap V3 \\u94f8\\u9020\\u56de\\u8c03\\r\\n     * @param amount0Owed \\u9700\\u8981\\u652f\\u4ed8\\u7684\\u4ee3\\u5e010\\u6570\\u91cf\\r\\n     * @param amount1Owed \\u9700\\u8981\\u652f\\u4ed8\\u7684\\u4ee3\\u5e011\\u6570\\u91cf\\r\\n     * @param data \\u56de\\u8c03\\u6570\\u636e\\r\\n     */\\r\\n    function uniswapV3MintCallback(\\r\\n        uint256 amount0Owed,\\r\\n        uint256 amount1Owed,\\r\\n        bytes calldata data\\r\\n    ) external {\\r\\n        // \\u89e3\\u7801\\u56de\\u8c03\\u6570\\u636e\\r\\n        (address token0, address token1, uint256 maxAmount0, uint256 maxAmount1) = \\r\\n            abi.decode(data, (address, address, uint256, uint256));\\r\\n        \\r\\n        // \\u9a8c\\u8bc1\\u6b20\\u6b3e\\u4e0d\\u8d85\\u8fc7\\u6700\\u5927\\u5141\\u8bb8\\u503c (\\u4e3a\\u6781\\u5927\\u6570\\u91cf\\u653e\\u5bbd\\u9650\\u5236)\\r\\n        if (maxAmount0 < 1000000 * 10**18) {\\r\\n            require(amount0Owed <= maxAmount0, \\\"Amount0 exceeds maximum\\\");\\r\\n        }\\r\\n        if (maxAmount1 < 1000000 * 10**18) {\\r\\n            require(amount1Owed <= maxAmount1, \\\"Amount1 exceeds maximum\\\");\\r\\n        }\\r\\n        \\r\\n        // \\u8f6c\\u79fb\\u6240\\u9700\\u7684\\u4ee3\\u5e01\\u5230\\u6c60\\u5b50\\r\\n        if (amount0Owed > 0) {\\r\\n            IERC20(token0).transfer(msg.sender, amount0Owed);\\r\\n        }\\r\\n        if (amount1Owed > 0) {\\r\\n            IERC20(token1).transfer(msg.sender, amount1Owed);\\r\\n        }\\r\\n    }\\r\\n    \\r\\n    /**\\r\\n     * @dev Uniswap V3 \\u4ea4\\u6362\\u56de\\u8c03\\r\\n     * @param amount0Delta \\u4ee3\\u5e010\\u7684\\u53d8\\u5316\\u91cf\\uff08\\u6b63\\u6570=\\u53d1\\u9001\\u7ed9\\u6c60\\u5b50\\uff0c\\u8d1f\\u6570=\\u4ece\\u6c60\\u5b50\\u63a5\\u6536\\uff09\\r\\n     * @param amount1Delta \\u4ee3\\u5e011\\u7684\\u53d8\\u5316\\u91cf\\r\\n     * @param data \\u56de\\u8c03\\u6570\\u636e\\r\\n     */\\r\\n    function uniswapV3SwapCallback(\\r\\n        int256 amount0Delta,\\r\\n        int256 amount1Delta,\\r\\n        bytes calldata data\\r\\n    ) external {\\r\\n        // \\u89e3\\u7801\\u56de\\u8c03\\u6570\\u636e\\r\\n        (address tokenIn, /* address tokenOut */, uint256 maxAmountIn) = \\r\\n            abi.decode(data, (address, address, uint256));\\r\\n        \\r\\n        // \\u786e\\u5b9a\\u9700\\u8981\\u652f\\u4ed8\\u7684\\u4ee3\\u5e01\\u548c\\u6570\\u91cf\\r\\n        if (amount0Delta > 0) {\\r\\n            // \\u9700\\u8981\\u652f\\u4ed8\\u4ee3\\u5e010\\r\\n            uint256 amountToPay = uint256(amount0Delta);\\r\\n            require(amountToPay <= maxAmountIn, \\\"Amount exceeds maximum\\\");\\r\\n            IERC20(tokenIn).transfer(msg.sender, amountToPay);\\r\\n        }\\r\\n        \\r\\n        if (amount1Delta > 0) {\\r\\n            // \\u9700\\u8981\\u652f\\u4ed8\\u4ee3\\u5e011\\r\\n            uint256 amountToPay = uint256(amount1Delta);\\r\\n            require(amountToPay <= maxAmountIn, \\\"Amount exceeds maximum\\\");\\r\\n            IERC20(tokenIn).transfer(msg.sender, amountToPay);\\r\\n        }\\r\\n    }\\r\\n    \\r\\n    /**\\r\\n     * @dev \\u4e3a\\u6d4b\\u8bd5\\u5408\\u7ea6\\u63d0\\u4f9b\\u4ee3\\u5e01\\r\\n     * @param token \\u4ee3\\u5e01\\u5730\\u5740\\r\\n     * @param amount \\u6570\\u91cf\\r\\n     */\\r\\n    function receiveTokens(address token, uint256 amount) external {\\r\\n        IERC20(token).transferFrom(msg.sender, address(this), amount);\\r\\n    }\\r\\n    \\r\\n    /**\\r\\n     * @dev \\u83b7\\u53d6\\u4ee3\\u5e01\\u4f59\\u989d\\r\\n     * @param token \\u4ee3\\u5e01\\u5730\\u5740\\r\\n     * @return \\u4f59\\u989d\\r\\n     */\\r\\n    function getBalance(address token) external view returns (uint256) {\\r\\n        return IERC20(token).balanceOf(address(this));\\r\\n    }\\r\\n} \",\"keccak256\":\"0x1360933cfda9e5c38f76fee239981c45bfc7d68faf3da2e10ce940193213dc2a\",\"license\":\"MIT\"}},\"version\":1}",
+  "bytecode": "0x6080604052348015600f57600080fd5b5061071f8061001f6000396000f3fe608060405234801561001057600080fd5b506004361061004c5760003560e01c80633572913014610051578063d348799714610066578063f8b2cb4f14610079578063fa461e331461009e575b600080fd5b61006461005f36600461053b565b6100b1565b005b6100646100743660046105b0565b61012d565b61008c610087366004610603565b61030b565b60405190815260200160405180910390f35b6100646100ac3660046105b0565b61037c565b6040516323b872dd60e01b8152336004820152306024820152604481018290526001600160a01b038316906323b872dd906064016020604051808303816000875af1158015610104573d6000803e3d6000fd5b505050506040513d601f19601f820116820180604052508101906101289190610627565b505050565b600080808061013e85870187610649565b935093509350935069d3c21bcecceda10000008210156101ad57818811156101ad5760405162461bcd60e51b815260206004820152601760248201527f416d6f756e74302065786365656473206d6178696d756d00000000000000000060448201526064015b60405180910390fd5b69d3c21bcecceda100000081101561020f578087111561020f5760405162461bcd60e51b815260206004820152601760248201527f416d6f756e74312065786365656473206d6178696d756d00000000000000000060448201526064016101a4565b87156102885760405163a9059cbb60e01b8152336004820152602481018990526001600160a01b0385169063a9059cbb906044016020604051808303816000875af1158015610262573d6000803e3d6000fd5b505050506040513d601f19601f820116820180604052508101906102869190610627565b505b86156103015760405163a9059cbb60e01b8152336004820152602481018890526001600160a01b0384169063a9059cbb906044016020604051808303816000875af11580156102db573d6000803e3d6000fd5b505050506040513d601f19601f820116820180604052508101906102ff9190610627565b505b5050505050505050565b6040516370a0823160e01b81523060048201526000906001600160a01b038316906370a0823190602401602060405180830381865afa158015610352573d6000803e3d6000fd5b505050506040513d601f19601f82011682018060405250810190610376919061068f565b92915050565b60008061038b838501856106a8565b925050915060008613156104575785818111156103e35760405162461bcd60e51b8152602060048201526016602482015275416d6f756e742065786365656473206d6178696d756d60501b60448201526064016101a4565b60405163a9059cbb60e01b8152336004820152602481018290526001600160a01b0384169063a9059cbb906044016020604051808303816000875af1158015610430573d6000803e3d6000fd5b505050506040513d601f19601f820116820180604052508101906104549190610627565b50505b600085131561051b5784818111156104aa5760405162461bcd60e51b8152602060048201526016602482015275416d6f756e742065786365656473206d6178696d756d60501b60448201526064016101a4565b60405163a9059cbb60e01b8152336004820152602481018290526001600160a01b0384169063a9059cbb906044016020604051808303816000875af11580156104f7573d6000803e3d6000fd5b505050506040513d601f19601f820116820180604052508101906103019190610627565b505050505050565b6001600160a01b038116811461053857600080fd5b50565b6000806040838503121561054e57600080fd5b823561055981610523565b946020939093013593505050565b60008083601f84011261057957600080fd5b50813567ffffffffffffffff81111561059157600080fd5b6020830191508360208285010111156105a957600080fd5b9250929050565b600080600080606085870312156105c657600080fd5b8435935060208501359250604085013567ffffffffffffffff8111156105eb57600080fd5b6105f787828801610567565b95989497509550505050565b60006020828403121561061557600080fd5b813561062081610523565b9392505050565b60006020828403121561063957600080fd5b8151801515811461062057600080fd5b6000806000806080858703121561065f57600080fd5b843561066a81610523565b9350602085013561067a81610523565b93969395505050506040820135916060013590565b6000602082840312156106a157600080fd5b5051919050565b6000806000606084860312156106bd57600080fd5b83356106c881610523565b925060208401356106d881610523565b92959294505050604091909101359056fea26469706673582212207efcb52c77fe3e95d2da4a1f4796f02928b3d07fe1a8ea60555bae5cfcd9b68764736f6c634300081c0033",
+  "deployedBytecode": "0x608060405234801561001057600080fd5b506004361061004c5760003560e01c80633572913014610051578063d348799714610066578063f8b2cb4f14610079578063fa461e331461009e575b600080fd5b61006461005f36600461053b565b6100b1565b005b6100646100743660046105b0565b61012d565b61008c610087366004610603565b61030b565b60405190815260200160405180910390f35b6100646100ac3660046105b0565b61037c565b6040516323b872dd60e01b8152336004820152306024820152604481018290526001600160a01b038316906323b872dd906064016020604051808303816000875af1158015610104573d6000803e3d6000fd5b505050506040513d601f19601f820116820180604052508101906101289190610627565b505050565b600080808061013e85870187610649565b935093509350935069d3c21bcecceda10000008210156101ad57818811156101ad5760405162461bcd60e51b815260206004820152601760248201527f416d6f756e74302065786365656473206d6178696d756d00000000000000000060448201526064015b60405180910390fd5b69d3c21bcecceda100000081101561020f578087111561020f5760405162461bcd60e51b815260206004820152601760248201527f416d6f756e74312065786365656473206d6178696d756d00000000000000000060448201526064016101a4565b87156102885760405163a9059cbb60e01b8152336004820152602481018990526001600160a01b0385169063a9059cbb906044016020604051808303816000875af1158015610262573d6000803e3d6000fd5b505050506040513d601f19601f820116820180604052508101906102869190610627565b505b86156103015760405163a9059cbb60e01b8152336004820152602481018890526001600160a01b0384169063a9059cbb906044016020604051808303816000875af11580156102db573d6000803e3d6000fd5b505050506040513d601f19601f820116820180604052508101906102ff9190610627565b505b5050505050505050565b6040516370a0823160e01b81523060048201526000906001600160a01b038316906370a0823190602401602060405180830381865afa158015610352573d6000803e3d6000fd5b505050506040513d601f19601f82011682018060405250810190610376919061068f565b92915050565b60008061038b838501856106a8565b925050915060008613156104575785818111156103e35760405162461bcd60e51b8152602060048201526016602482015275416d6f756e742065786365656473206d6178696d756d60501b60448201526064016101a4565b60405163a9059cbb60e01b8152336004820152602481018290526001600160a01b0384169063a9059cbb906044016020604051808303816000875af1158015610430573d6000803e3d6000fd5b505050506040513d601f19601f820116820180604052508101906104549190610627565b50505b600085131561051b5784818111156104aa5760405162461bcd60e51b8152602060048201526016602482015275416d6f756e742065786365656473206d6178696d756d60501b60448201526064016101a4565b60405163a9059cbb60e01b8152336004820152602481018290526001600160a01b0384169063a9059cbb906044016020604051808303816000875af11580156104f7573d6000803e3d6000fd5b505050506040513d601f19601f820116820180604052508101906103019190610627565b505050505050565b6001600160a01b038116811461053857600080fd5b50565b6000806040838503121561054e57600080fd5b823561055981610523565b946020939093013593505050565b60008083601f84011261057957600080fd5b50813567ffffffffffffffff81111561059157600080fd5b6020830191508360208285010111156105a957600080fd5b9250929050565b600080600080606085870312156105c657600080fd5b8435935060208501359250604085013567ffffffffffffffff8111156105eb57600080fd5b6105f787828801610567565b95989497509550505050565b60006020828403121561061557600080fd5b813561062081610523565b9392505050565b60006020828403121561063957600080fd5b8151801515811461062057600080fd5b6000806000806080858703121561065f57600080fd5b843561066a81610523565b9350602085013561067a81610523565b93969395505050506040820135916060013590565b6000602082840312156106a157600080fd5b5051919050565b6000806000606084860312156106bd57600080fd5b83356106c881610523565b925060208401356106d881610523565b92959294505050604091909101359056fea26469706673582212207efcb52c77fe3e95d2da4a1f4796f02928b3d07fe1a8ea60555bae5cfcd9b68764736f6c634300081c0033",
+  "devdoc": {
+    "details": "Uniswap V3 铸造回调测试合约",
+    "kind": "dev",
+    "methods": {
+      "getBalance(address)": {
+        "details": "获取代币余额",
+        "params": {
+          "token": "代币地址"
+        },
+        "returns": {
+          "_0": "余额"
+        }
+      },
+      "receiveTokens(address,uint256)": {
+        "details": "为测试合约提供代币",
+        "params": {
+          "amount": "数量",
+          "token": "代币地址"
+        }
+      },
+      "uniswapV3MintCallback(uint256,uint256,bytes)": {
+        "details": "Uniswap V3 铸造回调",
+        "params": {
+          "amount0Owed": "需要支付的代币0数量",
+          "amount1Owed": "需要支付的代币1数量",
+          "data": "回调数据"
+        }
+      },
+      "uniswapV3SwapCallback(int256,int256,bytes)": {
+        "details": "Uniswap V3 交换回调",
+        "params": {
+          "amount0Delta": "代币0的变化量（正数=发送给池子，负数=从池子接收）",
+          "amount1Delta": "代币1的变化量",
+          "data": "回调数据"
+        }
+      }
+    },
+    "version": 1
+  },
+  "userdoc": {
+    "kind": "user",
+    "methods": {},
+    "version": 1
+  },
+  "storageLayout": {
+    "storage": [],
+    "types": null
+  }
+}
